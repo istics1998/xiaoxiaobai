@@ -1,0 +1,29 @@
+{
+  "refresh_command_observation": false,
+  "requested_speed": 0.2,
+  "case": "skate_glide",
+  "file": "skate_glide.onnx",
+  "task": "Mjlab-Skate-Xiaoxiaobai",
+  "type": "neural_policy",
+  "observation_path": "task actor observation",
+  "status": "executed",
+  "seed": 42,
+  "seconds": 8.0,
+  "steps": 400,
+  "deployment_no_reset": false,
+  "reset_count": 0,
+  "termination_events": [],
+  "physical_fall_events": 0,
+  "policy_sha256": "7bd10e62cc5cbbe3e637896e8cf737d43ab77e4df78ff92d7bf97f4588ffbf3a",
+  "video": "results/skate_glide.mp4",
+  "min_height": 0.16774418950080872,
+  "max_tilt_deg": 8.472478866577148,
+  "final_height": 0.1680821031332016,
+  "final_tilt_deg": 3.9280500411987305,
+  "displacement_xyz": [
+    0.6965858936309814,
+    -0.18960773944854736,
+    -0.03460127115249634
+  ],
+  "head_pitch": "Not simulated in the upstream model"
+}

@@ -1,0 +1,31 @@
+{
+  "refresh_command_observation": false,
+  "requested_speed": 0.2,
+  "case": "chill_lie",
+  "file": "chill_lie.npz",
+  "task": "Mjlab-PropUp-Xiaoxiaobai",
+  "type": "joint_stream",
+  "observation_path": "task actor observation",
+  "status": "executed",
+  "seed": 42,
+  "seconds": 40.0,
+  "steps": 2000,
+  "deployment_no_reset": false,
+  "reset_count": 0,
+  "termination_events": [],
+  "physical_fall_events": null,
+  "policy_sha256": "9cd533e2240dbc1325f9781435cd105e05d0f85b6977cc949526b7415fe4e87b",
+  "video": "results/chill_lie.mp4",
+  "min_height": 0.036688193678855896,
+  "max_tilt_deg": 95.10888671875,
+  "final_height": 0.037137776613235474,
+  "final_tilt_deg": 86.74561309814453,
+  "displacement_xyz": [
+    -0.031110214069485664,
+    0.007082548923790455,
+    -0.00437222421169281
+  ],
+  "clip_frames": 2000,
+  "environment_reference_frozen": true,
+  "head_pitch": "Not simulated in the upstream model"
+}

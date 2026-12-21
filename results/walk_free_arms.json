@@ -1,0 +1,29 @@
+{
+  "refresh_command_observation": false,
+  "requested_speed": 0.2,
+  "case": "walk_free_arms",
+  "file": "walk_free_arms.onnx",
+  "task": "Mjlab-Velocity-Xiaoxiaobai-FreeArms",
+  "type": "neural_policy",
+  "observation_path": "task actor observation",
+  "status": "executed",
+  "seed": 42,
+  "seconds": 8.0,
+  "steps": 400,
+  "deployment_no_reset": false,
+  "reset_count": 0,
+  "termination_events": [],
+  "physical_fall_events": 0,
+  "policy_sha256": "d49adb95f49011d86392246f7bd5bf0d3602f1e37094e31f0d001b96043753bb",
+  "video": "results/walk_free_arms.mp4",
+  "min_height": 0.16891147196292877,
+  "max_tilt_deg": 11.221545219421387,
+  "final_height": 0.18040195107460022,
+  "final_tilt_deg": 7.073821544647217,
+  "displacement_xyz": [
+    -1.0405553579330444,
+    -1.0958229303359985,
+    -0.002363860607147217
+  ],
+  "head_pitch": "Not simulated in the upstream model"
+}

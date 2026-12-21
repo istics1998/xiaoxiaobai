@@ -1,0 +1,29 @@
+{
+  "refresh_command_observation": false,
+  "requested_speed": 0.2,
+  "case": "skate_single_leg",
+  "file": "skate_single_leg.onnx",
+  "task": "Mjlab-Skate-Stroke-Xiaoxiaobai",
+  "type": "neural_policy",
+  "observation_path": "task actor observation",
+  "status": "executed",
+  "seed": 42,
+  "seconds": 8.0,
+  "steps": 400,
+  "deployment_no_reset": false,
+  "reset_count": 0,
+  "termination_events": [],
+  "physical_fall_events": 0,
+  "policy_sha256": "8ac57339ed98617fef20ed3d4453549cacea0fb0f0036156c2fa8649e4cacc96",
+  "video": "results/skate_single_leg.mp4",
+  "min_height": 0.16995643079280853,
+  "max_tilt_deg": 6.173840522766113,
+  "final_height": 0.17354078590869904,
+  "final_tilt_deg": 2.2776122093200684,
+  "displacement_xyz": [
+    0.9379229545593262,
+    -0.44886165857315063,
+    -0.0291425883769989
+  ],
+  "head_pitch": "Not simulated in the upstream model"
+}

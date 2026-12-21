@@ -1,0 +1,1015 @@
+{
+  "repository": "https://github.com/AI-FanGe/A-MicroRobot-that-can-Rollerskate",
+  "commit": "f4de92baffe394cd82d5d7140f3a48c4ed7282d4",
+  "snapshot_files": [
+    {
+      "path": "mjlab_xiaoxiaobai/LICENSE",
+      "git_blob": "db488c313d2c3f9fce4d22c065fe4b9e7de66d0a"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/LICENSE.Apache-2.0",
+      "git_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/README.md",
+      "git_blob": "b17c1228c8ed6d3bf40dc264bbdb72d6401515fd"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/pyproject.toml",
+      "git_blob": "1e83fc77fa126381d0e23a2d92ce0c88561d0c2a"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/add_action_outputs.py",
+      "git_blob": "1636e5e696a4c303b7d3716b437912623bb59f39"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/analyze_gait_asymmetry.py",
+      "git_blob": "ff20d6976dc0f8cc9d6194ac1af80203cbc5486b"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/arm_ref_fit.py",
+      "git_blob": "dce4158d9e82814bff429eacb807432bb5273e8d"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/arm_roll_eval.py",
+      "git_blob": "72525fa3f29b30d6198fecc0a52e038d595e9ee9"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/auto_sweep_joint_limits.py",
+      "git_blob": "5efdee86fa7be05246d3ebb8e2c92901c0026455"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/build_arm_motion_bank.py",
+      "git_blob": "8c434f96e4c97d5c1e6154b4933e180099ea7c9f"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/calibrate_joint_limits_ui.py",
+      "git_blob": "7671915ae9d880f073558e15e7eb733cb6a5730e"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/chill_export.py",
+      "git_blob": "026b6c1a350bee463580039ec1d61a8f127315cf"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/chill_motion.py",
+      "git_blob": "d018d807665a4aa41ece253d5d2e939d8a06ba30"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/chill_sim.py",
+      "git_blob": "ad7dec46a0506dc5d122ce6e723d0f53af4b84b3"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/crowd_stage_videos.py",
+      "git_blob": "943f4f22ba9e5289cc70cbda47785b283a802975"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/dance_deploy_check.py",
+      "git_blob": "7aef69fe751fe8d457966277d0da3b0bcd1701c1"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/dance_eval.py",
+      "git_blob": "202b2acc79218a68aeb5139dbf18a177b7eac626"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/dance_feasibility.py",
+      "git_blob": "615a29a944f18685ea056f1ab09786279b80e6eb"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/dance_feet.py",
+      "git_blob": "eb64bf642431f9b10e59b545421684532cd217bf"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/dance_motion_npz.py",
+      "git_blob": "aa1abe735cc23a9cc82673c3a5ef961eb0bb055f"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/dance_music.py",
+      "git_blob": "bf1c6f19cebda29cba88ba76cfec6c3ebb3686ec"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/dance_video.py",
+      "git_blob": "63aabf6a7a76207aee8107d76964fdea83d33f55"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/deploy_pipeline_in_training_env.py",
+      "git_blob": "30dbe63bfa3d34003a8643cee68fe446c5d14dcc"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/distill_getup.py",
+      "git_blob": "566a4986e630599256978401e1afbaa5248ef7b3"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/drag_eval.py",
+      "git_blob": "cec1d82ec1afaee9bdb050a8701be3d7a6bce85f"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/eval_sweep.sh",
+      "git_blob": "9e9627cb211d05fbe295beef8f211d5c0b708204"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/export_dance.py",
+      "git_blob": "b7547afd47e4a763d49c02a7c6aeb2c30f264e13"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/fetch_g1_motions.py",
+      "git_blob": "9d79099b070454a8548623ffbc4dff96df756620"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/free_arms_eval.py",
+      "git_blob": "f5a6a4a6d3551c33be9b9c666e1d6a8d486bfd8f"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/getup_chain_eval.py",
+      "git_blob": "55f65d58ebbb1d60ab8c1937f0d23bad337d040b"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/getup_chain_video.py",
+      "git_blob": "ad92f652f9354e4430b8723590787c71573f6298"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/getup_eval.py",
+      "git_blob": "2cbe9b9395bcb7bc2bce09771e13513f7b8b6060"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/getup_torque_report.py",
+      "git_blob": "7a8b6da8ee86b23a86a5a881150bebb8f1f54b54"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/gymnastics_motion.py",
+      "git_blob": "ba9b9ef534c7d7f247a9f4181cc693c13aa15eae"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/gymnastics_preview.py",
+      "git_blob": "1674ba6d8e2955873fa5636cc7112436380aed2a"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/hand_lead_eval.py",
+      "git_blob": "fc29fad9e08cac62078c7bb2e741ea8958079dc7"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/insert_checkpoint_obs.py",
+      "git_blob": "c4e3b2805165e4b92c8a38d679bf8a00b15800e1"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/measure_signed_lateral_drift.py",
+      "git_blob": "ed847c4c8f7540b2a5e3885b7da89f962ee77e60"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/onnx_delay_probe.py",
+      "git_blob": "b69a5b24947975f7e24bd853c6980e219198544e"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/pad_checkpoint_obs.py",
+      "git_blob": "90ca839c9987965634beca37c41edc22c57b837d"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/peek_motion.py",
+      "git_blob": "26d0f182ec871b77d2579aed218a338e8107f4a3"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/policy_smoothness.py",
+      "git_blob": "fd3cd252e48864fd89080389c9804d54c31d06fc"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/preview_motion_csv.py",
+      "git_blob": "6795a03ade5a8d01a98a135b4eb5f3f22dd3e92a"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/preview_retarget.py",
+      "git_blob": "6dfae6f84288add7c57dc36cfbcb00a2d852b052"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/propup_deploy_check.py",
+      "git_blob": "fcf97beb388f42c6c108c4d1bbb18e705c41c4ee"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/propup_motion.py",
+      "git_blob": "bde0234264969b35f736d9d0403e968f33ef7328"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/propup_replay_check.py",
+      "git_blob": "d51f2e43730dbcb78241f0fa87c4b6e2eb287920"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/record_fixed_command_eval_videos.py",
+      "git_blob": "f1d0174be6093646e0d0cc6f345368d7a219743f"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/retarget_g1_to_xiaoxiaobai.py",
+      "git_blob": "f7dc665abd7b52ed174c0ba288a7529a083710ce"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/rhino3dm_backpack.py",
+      "git_blob": "c177431a2e3900fe895d9ed24af45d2405636870"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/rhino3dm_to_mjcf.py",
+      "git_blob": "1833d234696bcf4320fdc7343bfd327b9b5e9c8f"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/sim2real_cases.py",
+      "git_blob": "a3d23f76f74ef30b752931e449d802ff684ef4bd"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/sim2real_sensitivity.py",
+      "git_blob": "5597a0f3900c54c71bcd2f6e0e34350a88acb8cf"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/skate_demo_video.py",
+      "git_blob": "05664ae6d8bf1873570fb4d8bb10388323efa052"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/skate_eval.py",
+      "git_blob": "6e824eda15ba4e22afdd3aea4c92309d22bc809f"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/skate_posture.py",
+      "git_blob": "8b3f5eb9e8562404fe14c1d3e962ed2bcc5aadc2"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/skate_push_report.py",
+      "git_blob": "d08f3397586e05dc86d3b54b714fbe3427d9f8a4"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/skate_stroke_asymmetry.py",
+      "git_blob": "10c06d4d8b9880a47d3ff4b15ab13d5312f9cfc4"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/skate_stroke_phase_report.py",
+      "git_blob": "cfe42a5c15809f4c066718c779444b9cfca371a6"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/skate_stroke_report.py",
+      "git_blob": "3ec64abece4713eadf4cb480cec3902740cd9552"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/skate_vin_sweep.sh",
+      "git_blob": "668e9c622289ad96929917eddef7c3b7f1b3c04e"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/stand_push_eval.py",
+      "git_blob": "662bcfea383cce67eb5223d58211661e809cdb14"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/stool_eval.py",
+      "git_blob": "dffe9f0fc68acaaa310ffa79a9172d8102c304c4"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/train_timed_video.py",
+      "git_blob": "352e8c2856583b8fcc2284e7256306dd1c775c43"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/view_joint_sliders.py",
+      "git_blob": "0fa3745730699f6bd4c0f8a44d1d7788563aa9f3"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/walk_discharge_eval.py",
+      "git_blob": "13bc124e0d8d8f938fb7ece3d74dde704aa5619b"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/walk_posture_eval.py",
+      "git_blob": "3268928abf711fc70ee0d7c647873ad50592dc73"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/walk_stop_eval.py",
+      "git_blob": "0162991f34b5f36fd87959e00c910f21fcfbe4e8"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/walk_style_compare.py",
+      "git_blob": "e07b0f3b40fa1a72c14a2015c86615b462570475"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/walk_switch_eval.py",
+      "git_blob": "8dadb75f95c23993fbeb1fdea5f9f95b958373ea"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/scripts/walk_voltage_eval.py",
+      "git_blob": "a70aaa419f752a1f3bf61adb01681ddc5275666f"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/__init__.py",
+      "git_blob": "8f0841d8f75ad1b535432294d84e2c05be2d3a02"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/__init__.py",
+      "git_blob": "8f0841d8f75ad1b535432294d84e2c05be2d3a02"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/ankle_block__configuration_left.obj",
+      "git_blob": "59e4896c8b281e35281fd03eab47a3564a09a94b"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/ankle_block__configuration_left_motors.obj",
+      "git_blob": "1e87690ce65afa7d802eb3d83e4f059e76e76c45"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/ankle_block__configuration_right.obj",
+      "git_blob": "ac4fa3abbfb3ad48cb8658dd41e8c330edad8fc7"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/ankle_block__configuration_right_motors.obj",
+      "git_blob": "2daaa431363805c79ac41a14f41fc667fbbb578e"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/backpack_bag.obj",
+      "git_blob": "fb8c52e3ccaf7f3ae58befd7a826ba45360eed13"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/backpack_battery.obj",
+      "git_blob": "8d4dd457c112bbe3437e2080d5920d9194eaedfd"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/femur__configuration_left.obj",
+      "git_blob": "1ca66ed53d05fe9e6cc3d65dd3fa3c32da12c684"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/femur__configuration_right.obj",
+      "git_blob": "8ec081371e5d2e13e134ed689be95bca031d4971"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/foot.obj",
+      "git_blob": "e58f29138898910242618d02724482cbc3075ad5"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/foot_2.obj",
+      "git_blob": "f9dad75d8c65876d62d349d45b0aa839d0ebbfda"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/foot_2_motors.obj",
+      "git_blob": "100eb63ef4bc41305389e7a5af18fc3db344f71a"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/foot_motors.obj",
+      "git_blob": "15a8350b6548e2aa1bdc23e95531c7a6eee5c932"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/head.obj",
+      "git_blob": "cdc7360ca1cb1756f53b7670a019ffeeb0ee0d1c"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/head_motors.obj",
+      "git_blob": "a396ad4e1a5a13b3ddbbcef1387db88ae5eb24cf"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/hip.obj",
+      "git_blob": "fb0ecc39d788bdff82e49d114943493ebf43bb59"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/hip_2.obj",
+      "git_blob": "154599f84d083dc50d081507b218c38b5dc5d2ed"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/hip_2_motors.obj",
+      "git_blob": "8142b48d5e9db77eb220c4d63210dacf1c2eabf2"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/hip_block__configuration_left.obj",
+      "git_blob": "b5c90bddc630ae3b1b2461481da14e95fe77ee15"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/hip_block__configuration_left_motors.obj",
+      "git_blob": "66ab6aa77e99492df4ea6becd22a907732b7a207"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/hip_block__configuration_right.obj",
+      "git_blob": "58b3ac0185b743fa0d9b571d7309f7b7bd3b0928"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/hip_block__configuration_right_motors.obj",
+      "git_blob": "5c9f528cc4bd1bc05d137143f1cf63a73cd01029"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/hip_motors.obj",
+      "git_blob": "a18f4f0647da33338b0cf07e65a6068467a3b41b"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/humerus__configuration_left.obj",
+      "git_blob": "849c7f6a0bbe1b8d7de95c04311af2305d9db6b6"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/humerus__configuration_left_motors.obj",
+      "git_blob": "3565d8075f78fc5619b008b3955e1c56aa608187"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/humerus__configuration_right.obj",
+      "git_blob": "72eb7e55187165a1762b58ad9ed773ab9825726b"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/humerus__configuration_right_motors.obj",
+      "git_blob": "b697f3bdb6532226a4e22e3da07a886501ef0b80"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/radius.obj",
+      "git_blob": "ac8cf54038f260bab5886525c216e2316163034d"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/radius_2.obj",
+      "git_blob": "32bdc29d4ffec7ebbf204a7d0427b0575136f2bd"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/shoulder.obj",
+      "git_blob": "9e016a1453732c8f52bad14a27fc60e337b7e102"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/shoulder_2.obj",
+      "git_blob": "eb2a2dfc9eb1aa9dd59d793f9fafa37e0fd4fa41"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/tibia__configuration_left.obj",
+      "git_blob": "82918ec6e9cdd09f4ace86679cc2407e1df2e979"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/tibia__configuration_left_motors.obj",
+      "git_blob": "18d52db7ed0273af480f40a161f64d371815d8dc"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/tibia__configuration_right.obj",
+      "git_blob": "6fce118a0b748523b13fc4cc8666017e6bb78b1d"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/tibia__configuration_right_motors.obj",
+      "git_blob": "ef4a92536d142a60198f38f73d7afa2def9d2456"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/trunk.obj",
+      "git_blob": "25b45370aaad1e85e3bf5011a0055d74831573f2"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/trunk_motors.obj",
+      "git_blob": "a1e1786e7f5dd9d35345cf41e0c3f7132c86702a"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/backpack.json",
+      "git_blob": "00038cb8b6be97be4fa6832ca2a0e5e489964362"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/robot.xml",
+      "git_blob": "61da2879cbb4374125a536eb933962d2a1129ba4"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/scene.xml",
+      "git_blob": "be6fd8ac35e2073d2facc5ddc19fa396761538d0"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai_constants.py",
+      "git_blob": "d11bb3b47cf6a502fd82c1f0e3541f3b297d3bab"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/scripts/export_onnx.py",
+      "git_blob": "5607ecb34e9cb87b26a69cd913af21a7b483bef9"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/__init__.py",
+      "git_blob": "92c8e5fd96420e4be2a7f19a7dc052cea1c5a452"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/arm_ref_lean27000.npz",
+      "git_blob": "4b2e398bd327e4510a156f94555f3a5713bc9e85"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/data/arm_motion_bank.npz",
+      "git_blob": "b0be49c907f8fac4660df403ffaaad6bbaf9d64e"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/mdp.py",
+      "git_blob": "7c9a557e21471111e05f1f5257e325b59e78773c"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/symmetry.py",
+      "git_blob": "25705f188dd3df72494558404a5aba2ab0584620"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/teacher_ppo.py",
+      "git_blob": "cde557ab7804ef661427709ed53d3e168acacb38"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/xiaoxiaobai_dance_env_cfg.py",
+      "git_blob": "713945111d6c81902aaf44c1afa4f8b859ffcc50"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/xiaoxiaobai_drag_env_cfg.py",
+      "git_blob": "0c6bf5f32b5d7a7296a8bddfe5cf6ac89e6a472e"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/xiaoxiaobai_free_arms_env_cfg.py",
+      "git_blob": "2bbdb896ab6ee272b2f4b7c25521c74e70fea8f5"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/xiaoxiaobai_getup_env_cfg.py",
+      "git_blob": "101ee1c04bcc315a47fe0d096c116b9b1003934f"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/xiaoxiaobai_gymnastics_env_cfg.py",
+      "git_blob": "2b0da7e2f331b1638d7848ab2daef415dfa26304"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/xiaoxiaobai_peek_env_cfg.py",
+      "git_blob": "62199d84783385fb0cd868b9ac14d3feb7283482"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/xiaoxiaobai_propup_env_cfg.py",
+      "git_blob": "fb2183b65f2cd17a37d6e2fdc468a4bfe079a574"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/xiaoxiaobai_rollover_env_cfg.py",
+      "git_blob": "e918216c601bf855f5a0c117745389470c539035"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/xiaoxiaobai_sit_env_cfg.py",
+      "git_blob": "aafc0c34d5ec1f6b87f9d1f54b97dd6dd64fd1b6"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/xiaoxiaobai_situp_env_cfg.py",
+      "git_blob": "9b91563c2bc2ccbb104c9e3c30f8113293438ac9"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/xiaoxiaobai_skate_env_cfg.py",
+      "git_blob": "688a662787cf5f4b0015ac5c3cff3d3359fe14dd"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/xiaoxiaobai_skate_stroke_env_cfg.py",
+      "git_blob": "85f81ef2d9fcd62622b90ada2e6e198402b8fcba"
+    },
+    {
+      "path": "mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/xiaoxiaobai_velocity_env_cfg.py",
+      "git_blob": "69b0ea0082fd91b7bf2025b207c95bf379243e9f"
+    },
+    {
+      "path": "xiaoxiaobai/LICENSE",
+      "git_blob": "a85590e8aa20c04614d0abfd90ecca5d4ca0ad13"
+    },
+    {
+      "path": "xiaoxiaobai/src/agents/chill_chair.npz",
+      "git_blob": "89f33f40ea1b966e049c4b51b251be859c574ead"
+    },
+    {
+      "path": "xiaoxiaobai/src/agents/chill_lie.npz",
+      "git_blob": "048c107635bd78f3206f47e32f9257962fd62141"
+    },
+    {
+      "path": "xiaoxiaobai/src/agents/chill_sit.npz",
+      "git_blob": "092a84f602ea028aeb2f596f93a44dde69111744"
+    },
+    {
+      "path": "xiaoxiaobai/src/agents/gymnastics.onnx",
+      "git_blob": "d290546a8227b441e6bf6b24daeca5bbb8ec942a"
+    },
+    {
+      "path": "xiaoxiaobai/src/agents/gymnastics_music.wav",
+      "git_blob": "eafd5974402c768c2784e75ec90e06fbcdc0c10b"
+    },
+    {
+      "path": "xiaoxiaobai/src/agents/gymnastics_ref.npz",
+      "git_blob": "afdb0feab349da0a97e25496015c72f5b2f2c5f6"
+    },
+    {
+      "path": "xiaoxiaobai/src/agents/peek.onnx",
+      "git_blob": "39a9eba53f43148aaac78d350e9437f375b9047e"
+    },
+    {
+      "path": "xiaoxiaobai/src/agents/peek_ref.npz",
+      "git_blob": "54e5b7b7ec1e9e35c6c407864c2ec4f5a7e3569e"
+    },
+    {
+      "path": "xiaoxiaobai/src/agents/posture_ref.json",
+      "git_blob": "a58a6aed83b05859a20bfa09053307deca3c8e23"
+    },
+    {
+      "path": "xiaoxiaobai/src/agents/propup.onnx",
+      "git_blob": "4bb004990ae45e4ec2155d5640578725daa16b19"
+    },
+    {
+      "path": "xiaoxiaobai/src/agents/propup_ref.npz",
+      "git_blob": "6ab445f1e9c61e2368d0c619bbd13eb91754d1d5"
+    },
+    {
+      "path": "xiaoxiaobai/src/agents/skate_glide.onnx",
+      "git_blob": "d317f50d2af498596b5e5a31841543c0a1641178"
+    },
+    {
+      "path": "xiaoxiaobai/src/agents/skate_single_leg.onnx",
+      "git_blob": "a41ba5516bd5aeae2b8dd2636a712b16a2585b5f"
+    },
+    {
+      "path": "xiaoxiaobai/src/agents/wake_stretch.npz",
+      "git_blob": "6d1b509b9aca98064409b66e3d67557a0c5149e5"
+    },
+    {
+      "path": "xiaoxiaobai/src/agents/walk_free_arms.onnx",
+      "git_blob": "a7307e7bc6af11c3bbbd184a521dc295cc80e280"
+    },
+    {
+      "path": "xiaoxiaobai/src/agents/walk_low_battery_1.onnx",
+      "git_blob": "7215300fdd7df82dc50885b1a8006ce06a3f8cb0"
+    },
+    {
+      "path": "xiaoxiaobai/src/agents/walk_low_battery_2.onnx",
+      "git_blob": "37baec04478126d01c6a3101b209e8fef5ee9840"
+    },
+    {
+      "path": "xiaoxiaobai/src/api/__init__.py",
+      "git_blob": "1d6d29772df52eadfed00c3ea1c1fd361fb1172d"
+    },
+    {
+      "path": "xiaoxiaobai/src/api/__main__.py",
+      "git_blob": "ac2cb411dd1a3bfc496939dcb16d142368c97828"
+    },
+    {
+      "path": "xiaoxiaobai/src/api/backend.py",
+      "git_blob": "98f2ab4c7d7bd638288a64ef32a55624f6b0b34c"
+    },
+    {
+      "path": "xiaoxiaobai/src/api/ble.py",
+      "git_blob": "52e47184825ceb18da69ce194a613c781d398d82"
+    },
+    {
+      "path": "xiaoxiaobai/src/api/ble_gatt.py",
+      "git_blob": "c97e1da9548579c7c13001a674fcc99c78b8168e"
+    },
+    {
+      "path": "xiaoxiaobai/src/api/ble_mgmt.py",
+      "git_blob": "7e596bc149f6e7e02e96cdb60375b8f9ebbe6cd0"
+    },
+    {
+      "path": "xiaoxiaobai/src/api/chat.py",
+      "git_blob": "2243adac6daa005305aacfcf6cb2d3c88712e558"
+    },
+    {
+      "path": "xiaoxiaobai/src/api/events.py",
+      "git_blob": "39921b00ad588bc138eda3f081abfba0c70ebaa8"
+    },
+    {
+      "path": "xiaoxiaobai/src/api/gesture_store.py",
+      "git_blob": "66c621a1976cef629585e5f701666823895aebc7"
+    },
+    {
+      "path": "xiaoxiaobai/src/api/interaction.py",
+      "git_blob": "29475838a8ce717f0f9f3b7f279aa83a5cf0033e"
+    },
+    {
+      "path": "xiaoxiaobai/src/api/knowledge.py",
+      "git_blob": "92abf8e3282e4a3378900ebfea3fb890417cec01"
+    },
+    {
+      "path": "xiaoxiaobai/src/api/llm.py",
+      "git_blob": "7e10783baf8d74eedcb624cd51451c635165b85e"
+    },
+    {
+      "path": "xiaoxiaobai/src/api/local_player.py",
+      "git_blob": "dfcf21c70108cfa3914816132efc29a85a4e76e4"
+    },
+    {
+      "path": "xiaoxiaobai/src/api/memo.py",
+      "git_blob": "c9549614b6184f24a457cb3d44f7d2b6a9291a0c"
+    },
+    {
+      "path": "xiaoxiaobai/src/api/memory.py",
+      "git_blob": "a078932d3805058efa25f3a701c05fc905d49837"
+    },
+    {
+      "path": "xiaoxiaobai/src/api/mock_music.py",
+      "git_blob": "2b80cd6d86d5a6dec57c3577a3a5f555d0e8eeef"
+    },
+    {
+      "path": "xiaoxiaobai/src/api/mock_voice.py",
+      "git_blob": "517de6b4cb3ece295531d7530d96c15193d900ad"
+    },
+    {
+      "path": "xiaoxiaobai/src/api/motion.py",
+      "git_blob": "c40ff4be88e036c2be306160824c6bbacfc27aa6"
+    },
+    {
+      "path": "xiaoxiaobai/src/api/music.py",
+      "git_blob": "5e295cbbfc17adf89683de812b2da38609562109"
+    },
+    {
+      "path": "xiaoxiaobai/src/api/netease.py",
+      "git_blob": "12c9617694b46fc740c4076f1939a1ff4f205112"
+    },
+    {
+      "path": "xiaoxiaobai/src/api/protocol.py",
+      "git_blob": "3e5c4249c4b180624e24511264cf6d30b30f4cd7"
+    },
+    {
+      "path": "xiaoxiaobai/src/api/qr.py",
+      "git_blob": "2351e22ed1a8db3da157f71ac45a115c2040dc4e"
+    },
+    {
+      "path": "xiaoxiaobai/src/api/server.py",
+      "git_blob": "b5e2cc3e833f5db79730533dd39fb09a2e08d2a7"
+    },
+    {
+      "path": "xiaoxiaobai/src/api/store.py",
+      "git_blob": "33c6d6301d9d8d332b8551ffde6ffada0eba1f36"
+    },
+    {
+      "path": "xiaoxiaobai/src/api/wifi.py",
+      "git_blob": "31bc29bb2695877da0cc55484b332b77a8ed15ac"
+    },
+    {
+      "path": "xiaoxiaobai/src/api/workbuddy.py",
+      "git_blob": "174dbe811b67a5ce5fa61cb535ef5e987f8827bc"
+    },
+    {
+      "path": "xiaoxiaobai/src/beat_tracker.py",
+      "git_blob": "2f489bc811031f2cbdcfe9afc9fb298013c5cd68"
+    },
+    {
+      "path": "xiaoxiaobai/src/board.py",
+      "git_blob": "e7f29a6d718a2a418242d4cef6173ec7743a7ff8"
+    },
+    {
+      "path": "xiaoxiaobai/src/camera.py",
+      "git_blob": "24aaca86cf00897fd871d28bc240578c14fcc3be"
+    },
+    {
+      "path": "xiaoxiaobai/src/camera_stream.py",
+      "git_blob": "fb5c19923619af9c59bbbab65bc34b87c3aacfe4"
+    },
+    {
+      "path": "xiaoxiaobai/src/constants.py",
+      "git_blob": "cfa2b7f28a382644fbd6303e1c4b209803a6b0a3"
+    },
+    {
+      "path": "xiaoxiaobai/src/controller.py",
+      "git_blob": "2c9724eda28e899d4fd846f11edf6b1f7ea31b24"
+    },
+    {
+      "path": "xiaoxiaobai/src/debug/analyze_walk_rec.py",
+      "git_blob": "31aec70e7f2bf3e3a73affc3c0e8f682b865f08d"
+    },
+    {
+      "path": "xiaoxiaobai/src/debug/compare_walk_recs.py",
+      "git_blob": "6a4f8f7335326343f4785216e183d1f7cfb602ba"
+    },
+    {
+      "path": "xiaoxiaobai/src/debug/fit_zero_offsets.py",
+      "git_blob": "d9d2422966279d24ed4d0d5950e15bd04c074016"
+    },
+    {
+      "path": "xiaoxiaobai/src/debug/headless_deploy_check.py",
+      "git_blob": "51d2b9687589f462be3023f426a594db603f6534"
+    },
+    {
+      "path": "xiaoxiaobai/src/debug/joint_limit_slider.py",
+      "git_blob": "75d09429c3785cca17144335e65fade96d1ca439"
+    },
+    {
+      "path": "xiaoxiaobai/src/debug/mujoco_joint_slider_compare.py",
+      "git_blob": "08663770b7d2997a3c4e7746e94a80eb4a50bbaa"
+    },
+    {
+      "path": "xiaoxiaobai/src/debug/mujoco_motor_direction_check.py",
+      "git_blob": "2b71d42db37ca07a4b7de58ee2273682b6ab65ae"
+    },
+    {
+      "path": "xiaoxiaobai/src/debug/plot_head_log.py",
+      "git_blob": "b96f948fdb88e67856a54c8c27dd59002939dfa6"
+    },
+    {
+      "path": "xiaoxiaobai/src/debug/plot_walk_log.py",
+      "git_blob": "fdaf3572ec6bc0b2de7b22f2a12cd6865fed3795"
+    },
+    {
+      "path": "xiaoxiaobai/src/debug/policy_joint_slider_compare.py",
+      "git_blob": "888d6b2b189a55ae71a8f0a8420726ef1696bbb7"
+    },
+    {
+      "path": "xiaoxiaobai/src/debug/posture_ref.py",
+      "git_blob": "50595c726511fbe43f1ba719ff5ebfe00fe06974"
+    },
+    {
+      "path": "xiaoxiaobai/src/debug/sim2real_diag.py",
+      "git_blob": "9162a611098eefe2a5b7f888500b424e488a9cd6"
+    },
+    {
+      "path": "xiaoxiaobai/src/debug/sim_motor_check.py",
+      "git_blob": "e279f31196a7c9aab81165ba5245ea0da4755c27"
+    },
+    {
+      "path": "xiaoxiaobai/src/debug/sim_replay.py",
+      "git_blob": "b7fc8701f3b1c273b0c49597c762b59d3e551a97"
+    },
+    {
+      "path": "xiaoxiaobai/src/debug/training_direction_slider.py",
+      "git_blob": "9117858e73bc9aeafa63347d19352921208be2f6"
+    },
+    {
+      "path": "xiaoxiaobai/src/display_smile.py",
+      "git_blob": "321cc30e1d1cea8159b38cce91a90c6385817a9d"
+    },
+    {
+      "path": "xiaoxiaobai/src/esp32_link.py",
+      "git_blob": "622bee9de466268d3b8a10bd00126c1551ebfdf1"
+    },
+    {
+      "path": "xiaoxiaobai/src/esp32_uart_ota.py",
+      "git_blob": "9ba6dd109385b56cea1b38e6d3bcdebf5a2c748a"
+    },
+    {
+      "path": "xiaoxiaobai/src/expressions.py",
+      "git_blob": "32c5ceba3d308eb35d1843f366beda551da205e0"
+    },
+    {
+      "path": "xiaoxiaobai/src/face_engine.py",
+      "git_blob": "4b41460caf7d28a6397f86f17e83176b6f07acff"
+    },
+    {
+      "path": "xiaoxiaobai/src/fonts/NotoSansSC-Bold.otf",
+      "git_blob": "bb1cd230b350ece97fbbbecbbf903269b85eddd2"
+    },
+    {
+      "path": "xiaoxiaobai/src/fonts/NotoSansSC-Regular.otf",
+      "git_blob": "269c8ea12d3839a47c30cc199994fa1f1bf1d8bc"
+    },
+    {
+      "path": "xiaoxiaobai/src/fonts/OFL.txt",
+      "git_blob": "ba6d0ede24d861892cce14e4114167604fd77df4"
+    },
+    {
+      "path": "xiaoxiaobai/src/gamepad_daemon.py",
+      "git_blob": "dfec4d4724e7092adfa46396f89ad8174a3f4dc4"
+    },
+    {
+      "path": "xiaoxiaobai/src/gestures.py",
+      "git_blob": "fd3c5c8a7aac06856f60431c0488645cc92be936"
+    },
+    {
+      "path": "xiaoxiaobai/src/imu.py",
+      "git_blob": "95c9993a438be87b5c089da42a5487c0789b7d14"
+    },
+    {
+      "path": "xiaoxiaobai/src/imu_calib.py",
+      "git_blob": "6e3f9d1fa89040353a7781ffd5bab3288a1139c4"
+    },
+    {
+      "path": "xiaoxiaobai/src/imu_reader.py",
+      "git_blob": "2b4f1d0a9449fa7b7019e8a8a11ad97bc5a79cca"
+    },
+    {
+      "path": "xiaoxiaobai/src/input/__init__.py",
+      "git_blob": "ea31b861f64640f411dc0565e911035deeb6e5a8"
+    },
+    {
+      "path": "xiaoxiaobai/src/input/gamepad_input.py",
+      "git_blob": "31ab18e884eefc39bd5c6d462e546d9ec9a8bc6f"
+    },
+    {
+      "path": "xiaoxiaobai/src/input/input_source.py",
+      "git_blob": "4db20d683c78c3311189997febfa818276be7fcb"
+    },
+    {
+      "path": "xiaoxiaobai/src/input/keyboard_input.py",
+      "git_blob": "04449a622e30e6ddf44f077d39bf0a213c2a5a33"
+    },
+    {
+      "path": "xiaoxiaobai/src/input/remote_input.py",
+      "git_blob": "9ec8df08695db25101d7793409697b1fd18dabd3"
+    },
+    {
+      "path": "xiaoxiaobai/src/lead_teach.py",
+      "git_blob": "62850ebb03d2e82e6473d8969280d0bbcceadf37"
+    },
+    {
+      "path": "xiaoxiaobai/src/main.py",
+      "git_blob": "b9aaab97e3cc1c0c893c22c966d76369bca7cb93"
+    },
+    {
+      "path": "xiaoxiaobai/src/model/mjcf/robot.xml",
+      "git_blob": "b1b485be165105249124c1037898133a51af6b92"
+    },
+    {
+      "path": "xiaoxiaobai/src/model/mjcf/scene.xml",
+      "git_blob": "c1b27606acebb679dd1eeca2aa477ff5201c9a3a"
+    },
+    {
+      "path": "xiaoxiaobai/src/motor_health_check.py",
+      "git_blob": "ab1cf72f7267a13cea76937aed51d4642777ed87"
+    },
+    {
+      "path": "xiaoxiaobai/src/moves/__init__.py",
+      "git_blob": "ea31b861f64640f411dc0565e911035deeb6e5a8"
+    },
+    {
+      "path": "xiaoxiaobai/src/moves/chill.py",
+      "git_blob": "b8fa62e55eda4e78b211707febb2b8bfe163b621"
+    },
+    {
+      "path": "xiaoxiaobai/src/moves/dance.py",
+      "git_blob": "8127865d81ef9f3ab2acfd3f331750da082dd36f"
+    },
+    {
+      "path": "xiaoxiaobai/src/moves/lead.py",
+      "git_blob": "52cf4b936ec4f5e4b8268217634e3e232f6b4633"
+    },
+    {
+      "path": "xiaoxiaobai/src/moves/move.py",
+      "git_blob": "091f7d900ac219cf54e623bedd2ae2dcc6b33cad"
+    },
+    {
+      "path": "xiaoxiaobai/src/moves/propup.py",
+      "git_blob": "c0ef275ef6d333387a203c29b195a2c4297fe9dd"
+    },
+    {
+      "path": "xiaoxiaobai/src/moves/rotate_head.py",
+      "git_blob": "53051a54ca79170617fef9ae5f824b65fc7a3f00"
+    },
+    {
+      "path": "xiaoxiaobai/src/moves/skate.py",
+      "git_blob": "fceeb250b403cc8cc86669952bb6e19903f95ba0"
+    },
+    {
+      "path": "xiaoxiaobai/src/moves/upper_body.py",
+      "git_blob": "a93efbc6a9ee246b49657fc5fbf349d907d9b170"
+    },
+    {
+      "path": "xiaoxiaobai/src/moves/walk.py",
+      "git_blob": "57fbec0ac6741541693eeeeb02e21d269f53db39"
+    },
+    {
+      "path": "xiaoxiaobai/src/music_player.py",
+      "git_blob": "cdc21480fbec77cd8693b8ea2d15daad04c19e3f"
+    },
+    {
+      "path": "xiaoxiaobai/src/neutral_offset.py",
+      "git_blob": "580574be3ca2472ea1020c263766d8963d8d6bc8"
+    },
+    {
+      "path": "xiaoxiaobai/src/observer.py",
+      "git_blob": "55c051779fc3e7ec450497f1b2f3d807cd313cf4"
+    },
+    {
+      "path": "xiaoxiaobai/src/robot_controller.py",
+      "git_blob": "c5a551c3d875d2e018b9e4de4f031fbeb2454fd6"
+    },
+    {
+      "path": "xiaoxiaobai/src/scheduler.py",
+      "git_blob": "7f8cc0aa68408a64ba9975519fada006211171d5"
+    },
+    {
+      "path": "xiaoxiaobai/src/sim/__init__.py",
+      "git_blob": "ea31b861f64640f411dc0565e911035deeb6e5a8"
+    },
+    {
+      "path": "xiaoxiaobai/src/sim/mujoco_controller.py",
+      "git_blob": "8cd7c72e58517b98a9c201ca9ca0a15fb9c185fd"
+    },
+    {
+      "path": "xiaoxiaobai/src/sim/mujoco_input.py",
+      "git_blob": "1a6eb5a37792530dcc1a14416242c46ef4420ec0"
+    },
+    {
+      "path": "xiaoxiaobai/src/sim/sim_main.py",
+      "git_blob": "eba252d8ac73a538b46ca52f5c8af468f4581822"
+    },
+    {
+      "path": "xiaoxiaobai/src/song_analysis.py",
+      "git_blob": "073672e42de8740459ab0ab8dcb535ff7f232a6e"
+    },
+    {
+      "path": "xiaoxiaobai/src/speaker.py",
+      "git_blob": "6cb81f451b9cbbb90b0e066b8724f0501962e4c6"
+    },
+    {
+      "path": "xiaoxiaobai/src/stop.py",
+      "git_blob": "c85f685734258ce8672ffc4e775824e37f5eb0cb"
+    },
+    {
+      "path": "xiaoxiaobai/src/tilt_trim.py",
+      "git_blob": "a227225c477674b7f8e55cbcc3519a2cb76db2f0"
+    },
+    {
+      "path": "xiaoxiaobai/src/upper_body_slider.py",
+      "git_blob": "50a39ff6ae40b0e0ea468a5b32128313bb694a52"
+    },
+    {
+      "path": "xiaoxiaobai/src/voice_bridge.py",
+      "git_blob": "24f0550ccc26c2cac183ea3fd21a40a2f76b6a3f"
+    },
+    {
+      "path": "xiaoxiaobai/src/voice_catalog.py",
+      "git_blob": "cb0735ef1d0749830edfeb3e9eb1d3782d4200cf"
+    },
+    {
+      "path": "xiaoxiaobai/src/voice_chat.py",
+      "git_blob": "d152c15b389a521a04218080ea68987d4ae7a85a"
+    },
+    {
+      "path": "xiaoxiaobai/src/voice_preview.py",
+      "git_blob": "f4a7b755896a94539f4ed5ddb7181aadf6984a09"
+    },
+    {
+      "path": "xiaoxiaobai/src/volc_tts.py",
+      "git_blob": "d0a97da01e4d7b37a4c0f60766db8afe3b224ffa"
+    },
+    {
+      "path": "xiaoxiaobai/src/voltage.py",
+      "git_blob": "598c37560919d7a2e7970fb0b4478b1cb51975e8"
+    },
+    {
+      "path": "xiaoxiaobai/src/walk_recorder.py",
+      "git_blob": "c62f831da2cc15d0db3af91f2fca2f5bf921f520"
+    }
+  ],
+  "local_patch": null
+}

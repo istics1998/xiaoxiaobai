@@ -1,0 +1,31 @@
+{
+  "refresh_command_observation": false,
+  "requested_speed": 0.2,
+  "case": "wake_stretch",
+  "file": "wake_stretch.npz",
+  "task": "Mjlab-PropUp-Xiaoxiaobai",
+  "type": "joint_stream",
+  "observation_path": "task actor observation",
+  "status": "executed",
+  "seed": 42,
+  "seconds": 9.0,
+  "steps": 450,
+  "deployment_no_reset": false,
+  "reset_count": 0,
+  "termination_events": [],
+  "physical_fall_events": null,
+  "policy_sha256": "3377c3fad5185a4c08e287a7209534f19aa0107ab31a8e02d9756dc92d734a78",
+  "video": "results/wake_stretch.mp4",
+  "min_height": 0.03835202008485794,
+  "max_tilt_deg": 92.27828216552734,
+  "final_height": 0.03894364833831787,
+  "final_tilt_deg": 88.23637390136719,
+  "displacement_xyz": [
+    0.0017770492704585195,
+    0.0005118122207932174,
+    -0.0025663524866104126
+  ],
+  "clip_frames": 450,
+  "environment_reference_frozen": true,
+  "head_pitch": "Not simulated in the upstream model"
+}

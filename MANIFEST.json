@@ -1,0 +1,1489 @@
+{
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 95,
+      "sha256": "0b872ecd152ab8ac407d1a0851407f3cd669910be609cbccf59bbbd2f6956a50"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 35633,
+      "sha256": "52105487570364104dfe33c054bc86591a8f264a6cc6e2489b7200ca94ae4bf3"
+    },
+    {
+      "path": "PACKAGING_AUDIT.json",
+      "bytes": 416,
+      "sha256": "bddd19a1267e9d6c18d464135d2b97b88d82bc303e293791ad161b6c909a1b96"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6262,
+      "sha256": "efd5a2ec95090a543a581b824051b815845867f22d31a7291cd5824bee8da5c9"
+    },
+    {
+      "path": "THIRD_PARTY.md",
+      "bytes": 707,
+      "sha256": "b36981ff9d2ff15c3dc2d7a61ef10284280503732fdb046bca3ddf249007f10b"
+    },
+    {
+      "path": "UPSTREAM.json",
+      "bytes": 35959,
+      "sha256": "aeb75ffbf7e182352baabedc26602150d103c885df4d6139c31aab394f071314"
+    },
+    {
+      "path": "VALIDATION.json",
+      "bytes": 2456,
+      "sha256": "4ed2211e301353697ca821142db54661ea114dedcb1affd05a6a98e0860473f9"
+    },
+    {
+      "path": "assets/motions/gymnastics_v1_50hz.npz",
+      "bytes": 2793344,
+      "sha256": "309b4c24846690d9b5d6dc0bd3997e2004efe2fbf27b11625d7853b87f6f8342"
+    },
+    {
+      "path": "assets/motions/peek_v2_50hz.npz",
+      "bytes": 927908,
+      "sha256": "5db53000ca4f7c528f3d5bf150887872dd8ffd6d6a16f7c86754af4cdf9d08ac"
+    },
+    {
+      "path": "assets/motions/propup_fast_50hz.npz",
+      "bytes": 544688,
+      "sha256": "d75195870d02a43808dad8b649070312871eadddc6bf5033f117e4f0ee8ee738"
+    },
+    {
+      "path": "check_outputs.py",
+      "bytes": 2770,
+      "sha256": "472549f9c118f3b08e5803746610eb2efe084089884cefe37dab177d698895a5"
+    },
+    {
+      "path": "licenses/xiaoxiaobai-GPL-3.0.txt",
+      "bytes": 35633,
+      "sha256": "52105487570364104dfe33c054bc86591a8f264a6cc6e2489b7200ca94ae4bf3"
+    },
+    {
+      "path": "licenses/xiaoxiaobai-derived-Apache-2.0.txt",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "requirements/runtime.txt",
+      "bytes": 2867,
+      "sha256": "dcc82584076d08dbd96214d641c9a05ffbb9b87a279c49439092afa6f7ea73bb"
+    },
+    {
+      "path": "results/chill_chair.json",
+      "bytes": 926,
+      "sha256": "833a0d2aaa65411adcb0f578d4a77cca567e8448ee4000a018e68f03d1995c4c"
+    },
+    {
+      "path": "results/chill_chair.mp4",
+      "bytes": 496927,
+      "sha256": "9a497218cec055e2901151416727818d2e47fed39b2bce47adecfefe2c6aba8c"
+    },
+    {
+      "path": "results/chill_lie.json",
+      "bytes": 916,
+      "sha256": "bf8cb281cfa75911fb100174e9cde7171fa2104a9b1fcb3347f2adf60b814af7"
+    },
+    {
+      "path": "results/chill_lie.mp4",
+      "bytes": 454036,
+      "sha256": "dae0fd4677ba3afafda0433712fc9f03e68a0b8a00430236f3cbdf2d41dc0ca4"
+    },
+    {
+      "path": "results/chill_sit.json",
+      "bytes": 923,
+      "sha256": "9d52aceb7097b41ece1d4c4050c3f851a43bdb7ba0d727a8366aa88b6191ba84"
+    },
+    {
+      "path": "results/chill_sit.mp4",
+      "bytes": 401058,
+      "sha256": "3724e4327f8a748388ebf553475703eeb3332851086c6cacdf3588fce8792e63"
+    },
+    {
+      "path": "results/gymnastics.json",
+      "bytes": 1134,
+      "sha256": "1ed6a5fb0a998b1589226b506d28f267085a461172bb6622d1107d137e3e9e80"
+    },
+    {
+      "path": "results/gymnastics.mp4",
+      "bytes": 920905,
+      "sha256": "2ae26008bd57d005e16b4848d78ad250471326206080a084a13aa09fc6c97dfd"
+    },
+    {
+      "path": "results/index.html",
+      "bytes": 1181,
+      "sha256": "20be8f116276e6e2b56d70940667129ae83ed425736f7321f86b4324b692cfef"
+    },
+    {
+      "path": "results/peek.json",
+      "bytes": 1098,
+      "sha256": "9b61b1053b67665752021ceebf59179533230ebeb1e2e548aaae14b1fa599bbe"
+    },
+    {
+      "path": "results/peek.mp4",
+      "bytes": 268034,
+      "sha256": "182b87e00c581cbef8d79fbea5ce1a027f64c8b06448597fa0e03eebdc3125af"
+    },
+    {
+      "path": "results/propup.json",
+      "bytes": 1110,
+      "sha256": "01b1db16c30adf0cfd2ff7c5320a9e29f5205afcc101ab2f213d9cb79c0d31f1"
+    },
+    {
+      "path": "results/propup.mp4",
+      "bytes": 132398,
+      "sha256": "68b11901b1158125b520cf3d5de69f1c57ac12b281766140569f69149cdbea72"
+    },
+    {
+      "path": "results/skate_glide.json",
+      "bytes": 853,
+      "sha256": "7d7dcc1929e4f68ebf0d1a642112dd593b0e185ad3e82a2cdc9c4c2f74493ab2"
+    },
+    {
+      "path": "results/skate_glide.mp4",
+      "bytes": 247923,
+      "sha256": "637a53bbcc93b0592ed00fc604f39385a546172923898db7eb926316aaa8ec90"
+    },
+    {
+      "path": "results/skate_single_leg.json",
+      "bytes": 875,
+      "sha256": "3313f35173caa3c6db467cc866fa48d11496672370c57afbd6bff7048124d07f"
+    },
+    {
+      "path": "results/skate_single_leg.mp4",
+      "bytes": 303567,
+      "sha256": "f0cf5ee4efac3ad65bfaf806851a61616e2adfd33054e150361ba1b358d4706a"
+    },
+    {
+      "path": "results/wake_stretch.json",
+      "bytes": 926,
+      "sha256": "0992e046df188fdd3c110ef076ea9a09f4fe4742cbfdbd6ec3a2b17aa5b7e60a"
+    },
+    {
+      "path": "results/wake_stretch.mp4",
+      "bytes": 113323,
+      "sha256": "a67809a3128ff7df7181c94245889fc4cba1c38f95574b2a5baf08c3e2485050"
+    },
+    {
+      "path": "results/walk_free_arms.json",
+      "bytes": 876,
+      "sha256": "4be696bb3d0fcd52d94ac2c5583fa7be17b5155249ad9c140e0eb514d30a280f"
+    },
+    {
+      "path": "results/walk_free_arms.mp4",
+      "bytes": 292146,
+      "sha256": "fee292b7432cae2d80a86ad630904f87368d8d67d6d4614e5455dd3c7a32e48b"
+    },
+    {
+      "path": "results/walk_low_battery_1.json",
+      "bytes": 876,
+      "sha256": "72ac0b7dd8af8e1b6a2b932d5ed10415e5754e26692ba8f35520224ddad31c84"
+    },
+    {
+      "path": "results/walk_low_battery_1.mp4",
+      "bytes": 305221,
+      "sha256": "1293706e1002fc80d37d55547febc78c6d22069719956382d0edacfcce559c05"
+    },
+    {
+      "path": "results/walk_low_battery_2.json",
+      "bytes": 878,
+      "sha256": "327d605abbc82b084ca6c3c20a7a867bd44ddce44ed6290615c82e44bfb2ac45"
+    },
+    {
+      "path": "results/walk_low_battery_2.mp4",
+      "bytes": 304030,
+      "sha256": "eeda80e1b426c1ae98eb8d908318e67893640253a66f30b4cb03262817782ed8"
+    },
+    {
+      "path": "run.sh",
+      "bytes": 268,
+      "sha256": "4382742eda7416984f9941a4c9bcb39f6f49e5ec2d88a59cb1e46674955ac6a8"
+    },
+    {
+      "path": "run_all.sh",
+      "bytes": 412,
+      "sha256": "c50d01859ecb36d3b03d636f54dc7b5e7ed65bbe33f337529fb292d1578278eb"
+    },
+    {
+      "path": "setup.sh",
+      "bytes": 602,
+      "sha256": "8a03b560b70c8681c34769c72c7f7e55a4d1907e2ed6e36909c413b51b31139a"
+    },
+    {
+      "path": "tools/replay_xiaoxiaobai_catalog.py",
+      "bytes": 12598,
+      "sha256": "781edd16273fd4ade328bf07349631dc329430ad80312e072742fbb9fb7dbbf6"
+    },
+    {
+      "path": "tools/xiaoxiaobai_head_pitch.py",
+      "bytes": 3308,
+      "sha256": "14f5a18e3a6b3401b039e928d0cb74b18eb1fc8cea168ec763179611075ab6e5"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/LICENSE",
+      "bytes": 35633,
+      "sha256": "52105487570364104dfe33c054bc86591a8f264a6cc6e2489b7200ca94ae4bf3"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/LICENSE.Apache-2.0",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/README.md",
+      "bytes": 2614,
+      "sha256": "21b43864e94e1377fafd590d5f009f613c814ba62f6f5bc4f377f9da7e49bb29"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/pyproject.toml",
+      "bytes": 689,
+      "sha256": "8c4d56784ce54858855580585638db16e579056e7f2cff3042062ae3aa098c15"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/add_action_outputs.py",
+      "bytes": 2012,
+      "sha256": "4766012f8aad3b1fa50f6b890a0c83d5f31c8530dcc30f5f1aeb21c737326e4a"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/analyze_gait_asymmetry.py",
+      "bytes": 13560,
+      "sha256": "f4608ad7704004828cc69d253da28b2bc714b1b8b94ee44a9654d3b50f6cb0fd"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/arm_ref_fit.py",
+      "bytes": 3753,
+      "sha256": "3d48ec71918b87b02c47c3b8748a4c228f17f1dd2b4a2fb2d123976543285432"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/arm_roll_eval.py",
+      "bytes": 3415,
+      "sha256": "fb50be6b9636982e0960edce3f34b4183fcfa4873363d01dabe7e49592ec3a99"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/auto_sweep_joint_limits.py",
+      "bytes": 4460,
+      "sha256": "e161da8aa499d8ace995801ba7a740ca2edab15e65dd8960d28c6f59587c5821"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/build_arm_motion_bank.py",
+      "bytes": 5189,
+      "sha256": "d3cdf943778efd3b1be3e696d9c91dc8c75e373d8ce8c0f1e809c8082409e65f"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/calibrate_joint_limits_ui.py",
+      "bytes": 10467,
+      "sha256": "5521ed95629f89bc34f4a15d774c8916cfaa936d069405b39b0413b053ec8611"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/chill_export.py",
+      "bytes": 3063,
+      "sha256": "2bebe7c346c56d8474bdee0e3eb622663cc8bd3375dd3a49fb10c679384cfd94"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/chill_motion.py",
+      "bytes": 33840,
+      "sha256": "2d63325aab39683f47d7e03a3788b9a3babae98f0c70ecbf2912f6790c97a386"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/chill_sim.py",
+      "bytes": 5779,
+      "sha256": "b17e67f0851825827cb3b61599be11ef5ff2afb31a4e636dc23addba94089f52"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/crowd_stage_videos.py",
+      "bytes": 21312,
+      "sha256": "009549400acde450fd55b39d4dac3f422fd98fa1c74e53493247f7962d8b83f7"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/dance_deploy_check.py",
+      "bytes": 7014,
+      "sha256": "7ea4b798b95245e4f97cc021e535b291e885579f0f33437bd06c2eec17074124"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/dance_eval.py",
+      "bytes": 4923,
+      "sha256": "f22ec0d3fd5d98610398a1c1f8b973aacb4ed3fd3c2e259c04815769f32be70d"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/dance_feasibility.py",
+      "bytes": 4434,
+      "sha256": "674d97e374d129984d20ab6539003bbe42d3d950dd0d1b0686eceb1c49e6bf33"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/dance_feet.py",
+      "bytes": 3049,
+      "sha256": "454b22380608362156a50155fbc61f81360e190f0e4f8c1f6e1a705b20f220e3"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/dance_motion_npz.py",
+      "bytes": 6293,
+      "sha256": "10e8928010e094eff5baa0e4dd275c65aa65b7da5974c1c50fe4391d9ebe2a07"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/dance_music.py",
+      "bytes": 9967,
+      "sha256": "e26cd2786249c422fc61b45eae699ee0e2a7db9873cbb51abe3d624c148c3c39"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/dance_video.py",
+      "bytes": 4205,
+      "sha256": "ba2961f89df31223eb4f2f8ef6011ad9e9b10eff51ce6f8fe597748c76f2a255"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/deploy_pipeline_in_training_env.py",
+      "bytes": 9387,
+      "sha256": "3544b2756eca8d1600837db91024dd143de653b118628965eaa3976fdd19b417"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/distill_getup.py",
+      "bytes": 6296,
+      "sha256": "7e073de78edec7966627a1e066046929b7cdd40619a9fc641870e5bbbc2ee542"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/drag_eval.py",
+      "bytes": 4016,
+      "sha256": "0ce4424aacc900a8045d36442f7095e7322b320cbf254af7212505e7e4dc9da4"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/eval_sweep.sh",
+      "bytes": 634,
+      "sha256": "ca2ab1693a4cc90acce148f20528bae1a6af4533e5d1444e811067586fe9be3b"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/export_dance.py",
+      "bytes": 3624,
+      "sha256": "40385a404482fed8ff2b9ffe064da71e04581138db98c1f3e45ff275a862f37f"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/fetch_g1_motions.py",
+      "bytes": 7463,
+      "sha256": "3b628717ecba1e51107129b0f69548a111e43bc71993cfdf06cc2b5f170a90a7"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/free_arms_eval.py",
+      "bytes": 3620,
+      "sha256": "274cc59454426124bd57c2f3c9e14ca2242d3ee7f17496cb6bd84cd0bef34f59"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/getup_chain_eval.py",
+      "bytes": 3412,
+      "sha256": "b7b813e672438aab7ecb49a2adc1c8cd806b4375e7da442d7e14dbaf209dc052"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/getup_chain_video.py",
+      "bytes": 2987,
+      "sha256": "7421676844c234bf8d928f0916c16c860789d69bbe901a3d23185d3e38a0a5d7"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/getup_eval.py",
+      "bytes": 3277,
+      "sha256": "0e9f48a7e7ac2b5aff24d3a91154b65870896d83b7456ad68ef42c224a523065"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/getup_torque_report.py",
+      "bytes": 2955,
+      "sha256": "36032861bb7a4d486ffe48ab7c138e9f0f13d921f726f77d4af8e79f02817692"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/gymnastics_motion.py",
+      "bytes": 21728,
+      "sha256": "38e453a4ae51e117c51397c6b0b83a4aa70b482b761dc2ca581893c3108c2df0"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/gymnastics_preview.py",
+      "bytes": 4541,
+      "sha256": "cb1e4c6f4c797f1dff4f1de4594e46505614ee383f64a6d2e4e7547470413c93"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/hand_lead_eval.py",
+      "bytes": 3369,
+      "sha256": "1ff301263e098807614bcd070d91f058600a7dad53fd85ed324c6047df55e6e6"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/insert_checkpoint_obs.py",
+      "bytes": 1958,
+      "sha256": "591e75b189befac7f53843d67f2fb6334dca7fb052ea529f86af3dddcd49b1fa"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/measure_signed_lateral_drift.py",
+      "bytes": 7275,
+      "sha256": "ac154e0bfbfd417136354cca5bdd736a95d8c881bbd0a2f3910fe1070ba35976"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/onnx_delay_probe.py",
+      "bytes": 7356,
+      "sha256": "192655041973e4465ad48a955d3e102d7350d037d7eba87b2178274419d036d9"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/pad_checkpoint_obs.py",
+      "bytes": 1973,
+      "sha256": "17b114f86fd2aa3e73e1f90143032a7841168aa19847cb3017bc245c65c5ceb6"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/peek_motion.py",
+      "bytes": 8074,
+      "sha256": "4d05e97721328bcad72a7a5c9f1dcf703cd5786addb3eb37948017129bad1b95"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/policy_smoothness.py",
+      "bytes": 2856,
+      "sha256": "07009ef735ff3b0587ddc7e1330b622b6d412d8f492a8e7f743f82802e78dd18"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/preview_motion_csv.py",
+      "bytes": 4852,
+      "sha256": "434c18d75f6867145a8c776e0250173aa3164476a7fafc43694d622c165120a9"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/preview_retarget.py",
+      "bytes": 3920,
+      "sha256": "3fad4844746dacaecf340e2df4e3666698722b720f6c22e813fb9c0dcc5fb4eb"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/propup_deploy_check.py",
+      "bytes": 6915,
+      "sha256": "d96d5429b34e53d9a1cffd9fdfda6a5eafe893ebb9f6f739179966ddfe653849"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/propup_motion.py",
+      "bytes": 18729,
+      "sha256": "8f39c41a43940afd8a1601ea20eec4a428e8b761ee772bfdb5b7c43b278e69a9"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/propup_replay_check.py",
+      "bytes": 5830,
+      "sha256": "0a177878a6adcf1dd589f8e4c554caa3424d5a84b742b4984657d691443d7a9c"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/record_fixed_command_eval_videos.py",
+      "bytes": 12330,
+      "sha256": "529a8a01b830ce4e9a20c93ecb6d0d25a4611cf42cd4e4973f9d4bcf561992a9"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/retarget_g1_to_xiaoxiaobai.py",
+      "bytes": 15433,
+      "sha256": "7a5bfd8be27d307b3b2fca4000a63bd221488cb03eeef7f765de3e46d4aefb7b"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/rhino3dm_backpack.py",
+      "bytes": 2860,
+      "sha256": "45f81514eba1cc100e28a38987c50e4b02cea51edfa91fb7d4f6b3840a8670aa"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/rhino3dm_to_mjcf.py",
+      "bytes": 24659,
+      "sha256": "42e3c831d9c8b44750b39ac75318ef2e401d7a59bf49d45caa4eb8fa83d6e670"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/sim2real_cases.py",
+      "bytes": 8042,
+      "sha256": "397940e710f6e055f42d90b0827ff47d4b3515544ac30383c3e3d103fef232e4"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/sim2real_sensitivity.py",
+      "bytes": 9009,
+      "sha256": "b3e01ca0f5b48f3a67fc98050720b9220e14c856e9b4ac66832ed9a5c41a22c4"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/skate_demo_video.py",
+      "bytes": 18681,
+      "sha256": "8cf1b3b59716e5dcb4f6c13a1737edb5f6957a499ac94ad1864bdf19830bf420"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/skate_eval.py",
+      "bytes": 8874,
+      "sha256": "6b37e3b9eb115ea32e5c4fd89a2fafb1d49f2cc0caf54f56f6a1c6cf4a8a0c22"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/skate_posture.py",
+      "bytes": 4489,
+      "sha256": "de555a802fd8f3eb763001402211eb871e24973e9cb39e67fc25d0b6d56e3aec"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/skate_push_report.py",
+      "bytes": 5755,
+      "sha256": "ea94e291fe92298e8a01db36b1cf6a76044e59b4abbcb7fdaca3a48866b19cff"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/skate_stroke_asymmetry.py",
+      "bytes": 5579,
+      "sha256": "9513ee40b365939208e5d6f4054ac7e312f5d40b21ea7f67b8694f31f8075352"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/skate_stroke_phase_report.py",
+      "bytes": 8228,
+      "sha256": "a66fc7854e87856347b08685cc95c67e4a0c76f10547a66ec245f2ad9f57afc6"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/skate_stroke_report.py",
+      "bytes": 6010,
+      "sha256": "49d09480d8db1fbc6ead791570abf19444186f792649bd94a7e3c72a9fd4a228"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/skate_vin_sweep.sh",
+      "bytes": 1065,
+      "sha256": "977da3c6f6f5c4ab03085fbc127e6158b415c4b6e44cfcdef2ee4221e0e7f540"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/stand_push_eval.py",
+      "bytes": 4235,
+      "sha256": "50db5d9018d6927d48159c254da365626cec52b5d91e9494bc81d099b7998204"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/stool_eval.py",
+      "bytes": 5512,
+      "sha256": "e090c04495e52279e5f1612d7ff124b8000290650702c08dfa0f8ad51861bad9"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/train_timed_video.py",
+      "bytes": 1195,
+      "sha256": "cddd6725d306992daf959029466efcc3899f1c59281905137ebead9b93aff563"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/view_joint_sliders.py",
+      "bytes": 4306,
+      "sha256": "5c9bfc0a2a16a1742414305db7aa7c7b177f463cf263eebad3c8e6bea27881c6"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/walk_discharge_eval.py",
+      "bytes": 5917,
+      "sha256": "ad8ceb312a0bafb2f0546eb98ff6fedc1223754bcb4ebbe47c3dace884412f0a"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/walk_posture_eval.py",
+      "bytes": 5081,
+      "sha256": "079cf2bc600008b139180ff34ffed2fe849bfa18f44ad232db5aa5a7251a26cd"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/walk_stop_eval.py",
+      "bytes": 4233,
+      "sha256": "5951045eb6c6f76bc1fcce3f94446a7a5577f07b771f0b66df810e963650c1e7"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/walk_style_compare.py",
+      "bytes": 10972,
+      "sha256": "f50520a534eb3359c2c1d770b3644b5050c00718a8b87605294db1a0b955e5c5"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/walk_switch_eval.py",
+      "bytes": 5944,
+      "sha256": "d42eb7c0649839348bfdc870385cbda930018d0e074fc1039f4f3f152b0ac4c8"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/scripts/walk_voltage_eval.py",
+      "bytes": 3017,
+      "sha256": "1de8665c7bde7a7c752b81dc898c3be8b645f665153f39eb17e5e0547dfa34db"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/__init__.py",
+      "bytes": 70,
+      "sha256": "42ecbe3404bc520dc114f7d42b53d913716702d3afbb5e6b7027c668ccca66ef"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/__init__.py",
+      "bytes": 70,
+      "sha256": "42ecbe3404bc520dc114f7d42b53d913716702d3afbb5e6b7027c668ccca66ef"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/ankle_block__configuration_left.obj",
+      "bytes": 155138,
+      "sha256": "a87ac4055dfb1fd1e9a8129eaf53e3c3c83c9f45dfb62c00022df25136bc196d"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/ankle_block__configuration_left_motors.obj",
+      "bytes": 1169579,
+      "sha256": "e028328113c4e51bc5c068f5b5357c068ba9dc36fb99609089bdad86c7ec142a"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/ankle_block__configuration_right.obj",
+      "bytes": 150471,
+      "sha256": "e300695c0f1afbbaaf63a1176f09adb7dd8891d85beae5d718c1a9d6ef142595"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/ankle_block__configuration_right_motors.obj",
+      "bytes": 1171898,
+      "sha256": "c218fffdf31ed09975909870e32e4c42730aea48d0028e23d715e15671d78aa8"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/backpack_bag.obj",
+      "bytes": 591665,
+      "sha256": "0dca85640cac1e6ee7c3403a97fc8abe559170131a6715addc8e0649ad3d5838"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/backpack_battery.obj",
+      "bytes": 30263,
+      "sha256": "c2fb088303937ee04de7ef59b377304bf13e5c8859d9e9b8fa193a785d0602ec"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/femur__configuration_left.obj",
+      "bytes": 591529,
+      "sha256": "996d2a9e916c780240d707a7e47cda0392eb0ad9c4c7906ad5dcf7cd9ee24939"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/femur__configuration_right.obj",
+      "bytes": 591987,
+      "sha256": "bda68979ff440a40df1e0ee90b30d3fecf933057012d3ff630fe9fab281bd8db"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/foot.obj",
+      "bytes": 1334030,
+      "sha256": "d5bc8c82fb323de8a0e22619dc40387885c22bdead2f3d89b655f5de36a4a8c0"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/foot_2.obj",
+      "bytes": 1335472,
+      "sha256": "b204cb7aa34989e065ed1704a4feed7f6358c432e4c76c6e5c67978eda4ebf73"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/foot_2_motors.obj",
+      "bytes": 112363,
+      "sha256": "f1fb2d96ec49862f51303fd099f712b1fa207eae38d4139ac8fbe0ddb55741fd"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/foot_motors.obj",
+      "bytes": 112344,
+      "sha256": "0b2f8fa174d9b6f6b973c159dc1b4b8a39c773db90700502a3995f5c48c15b53"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/head.obj",
+      "bytes": 3616876,
+      "sha256": "43622518d3c3f83cd94a57588839c995287a170ff5b7e5e537be291ac6599db5"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/head_motors.obj",
+      "bytes": 633895,
+      "sha256": "0c78506e0a71b482eb6990b7b7d3087499fdedb269a75b832b58d7f95426ad70"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/hip.obj",
+      "bytes": 319805,
+      "sha256": "83b534db20add54bc6517801c7416bc662ad9329833588d5c83ffffe0755491b"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/hip_2.obj",
+      "bytes": 311903,
+      "sha256": "7f56784504e9537b08dab922bba310306543b91efcff8ec75e6457a9e38f57c1"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/hip_2_motors.obj",
+      "bytes": 110789,
+      "sha256": "82b8563b3e4549402fa2e1943ae0e5bef6e5b41822e8f272d969a1b9d5d71b14"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/hip_block__configuration_left.obj",
+      "bytes": 161424,
+      "sha256": "975b693048bb50428035a1be280ad237828be8f2e150bc987b1f5936ec21b5eb"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/hip_block__configuration_left_motors.obj",
+      "bytes": 1181634,
+      "sha256": "81a4f9d3b2f7839ee02bad9a1e1d6ea48e0d39b8bcdc8293e0fa56ec3e16a4f7"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/hip_block__configuration_right.obj",
+      "bytes": 161287,
+      "sha256": "bf8ad3fbafa3a890de86ee6bceea98e220e45e1af869b2cf378b94a17c25ecf7"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/hip_block__configuration_right_motors.obj",
+      "bytes": 1183991,
+      "sha256": "c90b4f86fbb95ac5f3e9b8be41d37bbc10598979c062513111b8594319b5fd3b"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/hip_motors.obj",
+      "bytes": 110784,
+      "sha256": "ecc9342c4e1141ec5d91363f5e296cb2d35bc1c57ece8f66089eb4a97c3f6669"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/humerus__configuration_left.obj",
+      "bytes": 98227,
+      "sha256": "42afd5d523fb8dd93f0ee2b5e3948ccf1d25fe53af03e27692be9e84df72e8e7"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/humerus__configuration_left_motors.obj",
+      "bytes": 1290344,
+      "sha256": "d19db6eb26a69bc63e7bc0b9351baca74476c551db41d7fefd5094aaa2443ad5"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/humerus__configuration_right.obj",
+      "bytes": 98146,
+      "sha256": "dced2d9110fc57db1f1c89ee031c8546bc857df2577fe10ea0d18382879fdb58"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/humerus__configuration_right_motors.obj",
+      "bytes": 1293546,
+      "sha256": "068368f784360cd435e965eb247c6190fd36bcfe54bc40177c1321b7dab6cc72"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/radius.obj",
+      "bytes": 1684322,
+      "sha256": "4122b7997a70fe22798b98c74218743b2a81650b38c9c3a5eba80980d57b9d81"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/radius_2.obj",
+      "bytes": 1686993,
+      "sha256": "4b026957a7a38aae135e1ddd5fa895e6f347e4965fde492e35c278ea011fc493"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/shoulder.obj",
+      "bytes": 787283,
+      "sha256": "cee11dd26c1ae6bbc2c73c0816454939138f4ae1165579b90bbde24993bb90c5"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/shoulder_2.obj",
+      "bytes": 774491,
+      "sha256": "d681341f5973d14cd648507c33b1698da2915676d6e5b6f311aee20e11fd52e0"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/tibia__configuration_left.obj",
+      "bytes": 524724,
+      "sha256": "b2212f15b5fd8df197c72feacc76d31a0f134cd03f0dcac634c0fd77c5bdef06"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/tibia__configuration_left_motors.obj",
+      "bytes": 606499,
+      "sha256": "2f4e24bfbd8793431d9f1fea763ba69300ebc743df3355176afdd1a821c60bea"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/tibia__configuration_right.obj",
+      "bytes": 520131,
+      "sha256": "4336725cda31f3276375947e987d8563014722300d5015ecf483bbf0e035424a"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/tibia__configuration_right_motors.obj",
+      "bytes": 595333,
+      "sha256": "e8dbaabe8fba0cec54f96ae1bd7629c3ea45666a6c0cc334a565120a631b36a8"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/trunk.obj",
+      "bytes": 7605590,
+      "sha256": "5f445e31316558f23550d09cf2530d2d4d5ad5701d01dbfa207868c62d2243ed"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/assets_outputmodel/trunk_motors.obj",
+      "bytes": 2719768,
+      "sha256": "add8679c8ff15c97d2f6279c60a978f2127c6ec853dae779564495919c32152d"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/backpack.json",
+      "bytes": 1363,
+      "sha256": "b898a05b488d3331a10a0a081b796da7eaaefd17be3f5c6e8150805b719b2513"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/robot.xml",
+      "bytes": 24020,
+      "sha256": "3b211883cd2561eb4aaa75d363daa32ac13a29d5adb3230d8f84af8ddfb74c74"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai/scene.xml",
+      "bytes": 997,
+      "sha256": "24bee2ec960328da1e09edc0c11a50cd9aa2b065b210690066dc5ca7c57c361b"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/robot/xiaoxiaobai_constants.py",
+      "bytes": 24044,
+      "sha256": "637ef346b9ef02fee694188a44836339013b13c7c13e3089c0d30196a19bdc3e"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/scripts/export_onnx.py",
+      "bytes": 5256,
+      "sha256": "986c1114329844c676f0c55441a3516eae62d83da742eac80ac783e11314f67a"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/__init__.py",
+      "bytes": 6276,
+      "sha256": "f9399252a0a216b061ca9fddc2a085538886c55c6a0cdb507aed4fe04ae1e7e4"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/arm_ref_lean27000.npz",
+      "bytes": 2752,
+      "sha256": "8d0a7695d54ca38b440ba55e1428ecc1b10f5f1728fe843df35fd6f59d2f0e76"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/data/arm_motion_bank.npz",
+      "bytes": 9320771,
+      "sha256": "d48b032a773975c04298566686280e29b70025f155a1856a96ca6f7083b8add4"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/mdp.py",
+      "bytes": 136310,
+      "sha256": "0ccdca7ec409873bdb611d3e634a197078cd7bfd175cd71b639f401bdb6d2536"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/symmetry.py",
+      "bytes": 5762,
+      "sha256": "3115cea9e7f97d769e2a643b9c02fc3f3f1dbbd651968f3b282c58e33a34384b"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/teacher_ppo.py",
+      "bytes": 6319,
+      "sha256": "b993d8c2b53ddb6237276d965a929cd0189ad5ed85979a0f2a8647cc813bb38a"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/xiaoxiaobai_dance_env_cfg.py",
+      "bytes": 8819,
+      "sha256": "150c73b04cede4d38f7cefc2ba9a346bc3e890aed1bdf79e6b2d2df5c43c3ffa"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/xiaoxiaobai_drag_env_cfg.py",
+      "bytes": 11469,
+      "sha256": "751f336cf6eb9b9f2e656f3192561f9a0191fa4b2e1468da86e1e28b8bbd9cb4"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/xiaoxiaobai_free_arms_env_cfg.py",
+      "bytes": 18622,
+      "sha256": "82d056645c4168cbf974633144f8b3c4b0a8bed053c506e22afc2ab64f35dbe2"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/xiaoxiaobai_getup_env_cfg.py",
+      "bytes": 12184,
+      "sha256": "bafe6ed228d515cf9569bb5b72ee168cde251092e03f512cc83518eade541208"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/xiaoxiaobai_gymnastics_env_cfg.py",
+      "bytes": 2387,
+      "sha256": "efc469d793c8712ec3935f0acd8929ed3d655b94986e623fdc57839170ccb089"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/xiaoxiaobai_peek_env_cfg.py",
+      "bytes": 1397,
+      "sha256": "c61dd5745a696fe4a6a0933ddfe09d804cd93501ae520b0ec9106b21b1d43f79"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/xiaoxiaobai_propup_env_cfg.py",
+      "bytes": 3831,
+      "sha256": "5be1fb005fab63a4ba7478862282d2d36561d27fe84c58d27fedf820ff93dd92"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/xiaoxiaobai_rollover_env_cfg.py",
+      "bytes": 3768,
+      "sha256": "7057de33dd4a1b8bcc43bb5f09db0aff6ddc5942d87a4046333ffc1115b9f090"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/xiaoxiaobai_sit_env_cfg.py",
+      "bytes": 9252,
+      "sha256": "78c96d819472fcf6233ff3e73ff2c820092a44ad13062b81eca5d3342ab04741"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/xiaoxiaobai_situp_env_cfg.py",
+      "bytes": 6545,
+      "sha256": "75d11a3cf711e0c3ca5bed27a1882e805c3ae8639a2cf4c821c00a5b3e64154d"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/xiaoxiaobai_skate_env_cfg.py",
+      "bytes": 17988,
+      "sha256": "e661b73f80c75f955dec7d63a96193165f55a13417f29c0f3b7e929039d53021"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/xiaoxiaobai_skate_stroke_env_cfg.py",
+      "bytes": 13114,
+      "sha256": "8f66e38d1b146ae8e2f194c8be882fe1f401e4a50e81916096d09c51e290b026"
+    },
+    {
+      "path": "upstream/mjlab_xiaoxiaobai/src/mjlab_xiaoxiaobai/tasks/xiaoxiaobai_velocity_env_cfg.py",
+      "bytes": 38655,
+      "sha256": "99efb23431043f10467ef60b960cc4029a124a28178ae14b9f0c4ae35b4ab907"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/LICENSE",
+      "bytes": 57134,
+      "sha256": "0718489f5c8ad95efb34e37541582f246a158b2373764da63cc005808bc7a644"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/agents/chill_chair.npz",
+      "bytes": 163954,
+      "sha256": "a7ae7f774039af8a7ef3114319b0e249274c752d5a586a3593680ece85b85641"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/agents/chill_lie.npz",
+      "bytes": 163974,
+      "sha256": "9cd533e2240dbc1325f9781435cd105e05d0f85b6977cc949526b7415fe4e87b"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/agents/chill_sit.npz",
+      "bytes": 163494,
+      "sha256": "44e83e673fea7b86f683320b8f8f5ec77cc47833412362188046544d37126ff5"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/agents/gymnastics.onnx",
+      "bytes": 880328,
+      "sha256": "45d0109879946092a3c4f6e89bc44b4e0c745dab712592bc89b901470a6c0535"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/agents/gymnastics_music.wav",
+      "bytes": 2308844,
+      "sha256": "8ad68caeaa852a780b019217f689cc3c8696135d34a50519cbf011d08109e572"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/agents/gymnastics_ref.npz",
+      "bytes": 376880,
+      "sha256": "33976d3d4776ae2eef428c7bd4e280391105d6da16c3c72bdf595b5f7f48aca5"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/agents/peek.onnx",
+      "bytes": 880348,
+      "sha256": "506470292bbeef2cb67a32723e49fa133048c96927fa64a41a1c0009cfacbf19"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/agents/peek_ref.npz",
+      "bytes": 126944,
+      "sha256": "000d5de0a6335c598423f5c049bda8c26d1fb086eff5595c90e47a20e3a1e2eb"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/agents/posture_ref.json",
+      "bytes": 2640,
+      "sha256": "0ca2a410e385d60797ae47afae0b25ce8dbd336b041d2f2a9cf404a0ddd31d74"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/agents/propup.onnx",
+      "bytes": 880350,
+      "sha256": "8584968dd88434380f7182d1a7e73bbcab2f672a6a0bb4895446c02a24711efb"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/agents/propup_ref.npz",
+      "bytes": 75612,
+      "sha256": "ea56ea59b50a819d4c96d323e26200f3c9e1a78c3b4d766b654e3110fa2f99a7"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/agents/skate_glide.onnx",
+      "bytes": 800070,
+      "sha256": "7bd10e62cc5cbbe3e637896e8cf737d43ab77e4df78ff92d7bf97f4588ffbf3a"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/agents/skate_single_leg.onnx",
+      "bytes": 804799,
+      "sha256": "8ac57339ed98617fef20ed3d4453549cacea0fb0f0036156c2fa8649e4cacc96"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/agents/wake_stretch.npz",
+      "bytes": 39394,
+      "sha256": "3377c3fad5185a4c08e287a7209534f19aa0107ab31a8e02d9756dc92d734a78"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/agents/walk_free_arms.onnx",
+      "bytes": 800101,
+      "sha256": "d49adb95f49011d86392246f7bd5bf0d3602f1e37094e31f0d001b96043753bb"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/agents/walk_low_battery_1.onnx",
+      "bytes": 800094,
+      "sha256": "f4c34ffc41721bb06156d155ed18d8c1d8574cea7c8f342d613185c8ccf5afaa"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/agents/walk_low_battery_2.onnx",
+      "bytes": 800104,
+      "sha256": "79e927d0007cb6052dde8ff5b977d2f4488f37c1f9f77ddf6080755957412ca2"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/api/__init__.py",
+      "bytes": 403,
+      "sha256": "c2f697e24b2423cfb13a1a7594c4aa9f08ec1a75d40c609eb1f50bb8f7dde938"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/api/__main__.py",
+      "bytes": 107,
+      "sha256": "552eea9410453732594fe032ffe389e371940ec35c1c5e42aba7dcde77a7ecb4"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/api/backend.py",
+      "bytes": 25341,
+      "sha256": "d5b0fd3d09c52cc4e453c993dab6e5c3d961fa372978acd3c07583d73a6940d0"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/api/ble.py",
+      "bytes": 26113,
+      "sha256": "bb2765af83d6249430ac8c2205cd68a9fa54f4a957b7df336206202543a64219"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/api/ble_gatt.py",
+      "bytes": 4634,
+      "sha256": "2aa16decbda6930d98576580676da4ca427639db7da3bfdb91788cfd73ec257b"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/api/ble_mgmt.py",
+      "bytes": 3826,
+      "sha256": "6ec2f7516b9d53e8af77f39fb673f28e216fd8b81a187e99690ae1d3b7cb1acf"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/api/chat.py",
+      "bytes": 56580,
+      "sha256": "9b662e8723fc4a21425a75b051ec8f51d86af19e5a701834f448c76d4f219c37"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/api/events.py",
+      "bytes": 1743,
+      "sha256": "7bcf2736ce52ac5b07af130b1922a50753c9bd7ab95148b83d20e7e9b19a2720"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/api/gesture_store.py",
+      "bytes": 4927,
+      "sha256": "cf04ca88cbdde02f9862bf443a46ceb66a0210e7fc99221b17c79a16c0469168"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/api/interaction.py",
+      "bytes": 22334,
+      "sha256": "9bacea4c4386f2c592308aac5b5a44a643c280313e3b817a315bc86d145549fd"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/api/knowledge.py",
+      "bytes": 7913,
+      "sha256": "73ce6b024fc98027ca629df15667ba0db73a4b3a33ee3918e9994a383237d4b8"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/api/llm.py",
+      "bytes": 13007,
+      "sha256": "0e92f3858a90e0f8dbbf7e0a64965a32e5a731f2b6fe227022ff1f94c0a57961"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/api/local_player.py",
+      "bytes": 6570,
+      "sha256": "e3638527db0b1a6e4ffc6d98754e755207d33351d31f0dad4c6b423747ba81be"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/api/memo.py",
+      "bytes": 25181,
+      "sha256": "a39b5b60482eefc9151362fbff752032b3a41826f5708b3cffb8669ee9950f0e"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/api/memory.py",
+      "bytes": 14263,
+      "sha256": "e6943915cc17d90a5f3d707797ed2b483d12ea644561c1c55633c7d204ff124b"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/api/mock_music.py",
+      "bytes": 3952,
+      "sha256": "1d8840735f981778408f57213c0e9eb929e6c43290d3ca024d1212bd3a48a489"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/api/mock_voice.py",
+      "bytes": 2398,
+      "sha256": "51b73b29fb9a306e1cca8101ed611d3f3a806d8937b3982cac8e34ce35ba338e"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/api/motion.py",
+      "bytes": 89505,
+      "sha256": "da2a6496a4f39de3c909f3e5f42f158e68a0bbc1f1f3d46a2e74d05e38141ac9"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/api/music.py",
+      "bytes": 40254,
+      "sha256": "d7ffda1e70436dcdb4e3189be8ddfeb9584270d7a3251bc59b53d124ee057770"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/api/netease.py",
+      "bytes": 30722,
+      "sha256": "4a86a704e667d65052f7e839b32e443b9fa508fa4c8ea53644c8939111425ef8"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/api/protocol.py",
+      "bytes": 5131,
+      "sha256": "6fca40f338e607beaabbe35971c8a57f0be8fc99da7b1676ea877e080d58648b"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/api/qr.py",
+      "bytes": 9899,
+      "sha256": "5c990f5b98a0a5e0533ab5c8c0b8fb9a9ca7c2223142da80b5c3f289bc175a7f"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/api/server.py",
+      "bytes": 79914,
+      "sha256": "90debb92663414a447549d4c026b53d1cd4b09f49174b15a9839f0532fa0e43e"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/api/store.py",
+      "bytes": 7105,
+      "sha256": "e8821c976bdb28c9813a72bc39916d20da70ec05299026b042332923614a2cbe"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/api/wifi.py",
+      "bytes": 12847,
+      "sha256": "0938f79f01d95a46a63db79e20641cd4d6f6f703f9d18ecf991f414fe2fa0e7b"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/api/workbuddy.py",
+      "bytes": 50796,
+      "sha256": "a217a5383921a5d6fc7f9a16e0731a1098e05563dde0c249d5b448c90e00cc86"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/beat_tracker.py",
+      "bytes": 12817,
+      "sha256": "a819b4e238f94238ba62b0b81b906092e14480d62c195faca1f79ee37d65dad0"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/board.py",
+      "bytes": 26791,
+      "sha256": "a8e990a56be64b3a91c3718870d5b49760b22668932e937cb6acd09f886cc8c6"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/camera.py",
+      "bytes": 3398,
+      "sha256": "55124922a8eed3dfedc1d51d74caa01606e932668c52a26d9dab3646b1874668"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/camera_stream.py",
+      "bytes": 11963,
+      "sha256": "219aa1c0565e2791d2b4b40219b056345e4922a9066cd161869850856c12b82d"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/constants.py",
+      "bytes": 21687,
+      "sha256": "77c7407ad0cd4eea06af5678d8b2dd6bc931d5cf4f6b5f7cf5b60d4f6973cd41"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/controller.py",
+      "bytes": 1355,
+      "sha256": "6c2d7dd5aa23f1470f0fea7015cb1980e01dd16a5507011fce564d71b19d1e97"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/debug/analyze_walk_rec.py",
+      "bytes": 6041,
+      "sha256": "35f00ebbdfffe8fb9be5b36a843ef0114b1e5ed3769faac0b53425002bd74166"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/debug/compare_walk_recs.py",
+      "bytes": 3673,
+      "sha256": "d862795c17b3b1381e3e4b3c9cf04208cbc538516729bafb29564057153df3ef"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/debug/fit_zero_offsets.py",
+      "bytes": 1823,
+      "sha256": "4c3c422a8721de4475ec97cf0b2fd7a024a4c5a96e5fe680bc90cae51325d8e9"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/debug/headless_deploy_check.py",
+      "bytes": 6431,
+      "sha256": "9fb84d76286f7e356f9e50809044acf55acf979955d2d2aa8154d1570335ba99"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/debug/joint_limit_slider.py",
+      "bytes": 12197,
+      "sha256": "06d22342738b3085821cff149186631aba480a9fea614e71070edcd1bf9457f6"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/debug/mujoco_joint_slider_compare.py",
+      "bytes": 31546,
+      "sha256": "5f745025b5ef30bef59aa2332e7c05169a38d5c15ca2d7cf368865c59a5c9347"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/debug/mujoco_motor_direction_check.py",
+      "bytes": 16340,
+      "sha256": "1d92ed537767e2b358a907b1382b92bb2d7dcf01b643c0c21dff42c85fe1768b"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/debug/plot_head_log.py",
+      "bytes": 1263,
+      "sha256": "f82bdbc8e5a411147abeced4f19dceaf303092ef2ef45f70bf1663112a12452f"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/debug/plot_walk_log.py",
+      "bytes": 961,
+      "sha256": "dfe8ad9c174c972c269ae424ddcd7ff2c30b5058065010254080930dcbddc964"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/debug/policy_joint_slider_compare.py",
+      "bytes": 7158,
+      "sha256": "65a0cb72114f8bafd4dace43f7dc4489c14db1c48de70817b64f4d3352774c94"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/debug/posture_ref.py",
+      "bytes": 7995,
+      "sha256": "f1af485004fa59a1598d180b5ac740b098ac78060fa80ed3612d04f1d2f6027e"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/debug/sim2real_diag.py",
+      "bytes": 11511,
+      "sha256": "e74f90c534aea1f3ed9c5fcdc0cd1ffea6029faf442a2d865854f5b2e4051801"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/debug/sim_motor_check.py",
+      "bytes": 3401,
+      "sha256": "d287f09b1d7adf89882fab43a763ff51444a8049beb606df262234dd4a16ee6d"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/debug/sim_replay.py",
+      "bytes": 4010,
+      "sha256": "77bc38008133e78807692485a67f22e07724aeb66faf259e5b9e3cf08d49c92d"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/debug/training_direction_slider.py",
+      "bytes": 7037,
+      "sha256": "11445108e72eb05bdcf322b6307199f87f1da6c3b4bbfdb02250003c7f491957"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/display_smile.py",
+      "bytes": 27272,
+      "sha256": "bb765ac1d8f49008806de41c0b0f8b0e4d487ad7921aa9fa3f071a39622a79e0"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/esp32_link.py",
+      "bytes": 33112,
+      "sha256": "3a863d033b60620586f0c7cff33fd161c9b630ad0adc6c32ebf61ba0f03520c6"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/esp32_uart_ota.py",
+      "bytes": 13460,
+      "sha256": "eeea6576f4374409f25cdae722eb91ce8711f1112ae27e6dde1fc37a7046f041"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/expressions.py",
+      "bytes": 54749,
+      "sha256": "ab7d5cb4980a07b51c02f7d8995703e32e196b78dab9eef75f3016507d910a55"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/face_engine.py",
+      "bytes": 55080,
+      "sha256": "595d93486fa5fb18d55b13ae7d143c4f8aa9a5a1022b047a2b11b9de015cb847"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/fonts/NotoSansSC-Bold.otf",
+      "bytes": 1575140,
+      "sha256": "a543fc70f7d0b42f893e8af86890627758555e37095a5b68480369d19268285c"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/fonts/NotoSansSC-Regular.otf",
+      "bytes": 1579228,
+      "sha256": "d39bb9fd2dd3fc40e26fa6ab6e15f4b56ebb134a877dc10ff52e529d711e42d6"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/fonts/OFL.txt",
+      "bytes": 4529,
+      "sha256": "21f8840bc68e3a34605c3b6cbb3bc69c5b908bd389fd09ec3a306933d94ddead"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/gamepad_daemon.py",
+      "bytes": 6942,
+      "sha256": "e602d4d567394635b78ce7184b9bc33efdf1f8d911a7e91a4f9137d88550ceb6"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/gestures.py",
+      "bytes": 73869,
+      "sha256": "cd40a401907317915fe8790aa54b81fca1b40d80b5c16d658b27fba8ebd19f00"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/imu.py",
+      "bytes": 2061,
+      "sha256": "ba8d62138e3b7c9a2131177632f326786e6a8fdca74cbfae6b29b49f13ee5c7f"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/imu_calib.py",
+      "bytes": 4604,
+      "sha256": "2d7a802ad3fe8cf6473454410269c49a586f5ba666a30be642d8bea66e046503"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/imu_reader.py",
+      "bytes": 7747,
+      "sha256": "46957d3c9792ed5315c1ed40e4d965ea03cc548bfed3daa4075465b5fe41bfce"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/input/__init__.py",
+      "bytes": 71,
+      "sha256": "8d826b3a38c8e80724cd92a494355504bd7c6fd2a87be0dda10f494c7463a636"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/input/gamepad_input.py",
+      "bytes": 9576,
+      "sha256": "855084a278a23894da5c856f89fa26be4aafb0258e4c7108d694f3dfad43abe4"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/input/input_source.py",
+      "bytes": 6427,
+      "sha256": "2a2970dae046c619a147a2151e92b81b3023b7a0254dd61a761d8c11788144d1"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/input/keyboard_input.py",
+      "bytes": 10503,
+      "sha256": "7c21fe41f6515287b81b5109314e65436135fc33da6f4d49a66ea265aaebb8a7"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/input/remote_input.py",
+      "bytes": 4632,
+      "sha256": "0df948f7c05316175d28a1b61cb13efc96a1f3ad589d3764275365a1e67cc86f"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/lead_teach.py",
+      "bytes": 13879,
+      "sha256": "93a804a609ac8db68d68ce01cbaf8b6699aab4eb45ae119707f4b4c387a86046"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/main.py",
+      "bytes": 6549,
+      "sha256": "e50a86e55a53829fd5bb5ddb4753d9be2bfa8be94bd2b518f7fcd4f17cb980f4"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/model/mjcf/robot.xml",
+      "bytes": 23853,
+      "sha256": "e69bea8be437407c8fe482817741689bfbfbc3fb11b4bc7fba39404d702a40ae"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/model/mjcf/scene.xml",
+      "bytes": 1162,
+      "sha256": "618b6d8bf8e8c64939929a197c082a2540fdfdbb1f4f7fa1583c4d95b731a88a"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/motor_health_check.py",
+      "bytes": 6939,
+      "sha256": "6f49333c2f1900cab2641fbb4571d6afbd0a8375b4a990656d8faf3cf42e24af"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/moves/__init__.py",
+      "bytes": 71,
+      "sha256": "8d826b3a38c8e80724cd92a494355504bd7c6fd2a87be0dda10f494c7463a636"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/moves/chill.py",
+      "bytes": 6779,
+      "sha256": "e484f874ad2f89ef6d858abb70aec7ef032bf322c0980b64c7bf23291cab5ba0"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/moves/dance.py",
+      "bytes": 7212,
+      "sha256": "2786e4fe12ee08e70ae1ea20d0d55d1d62007b422a885856924f70c58c77848f"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/moves/lead.py",
+      "bytes": 2590,
+      "sha256": "3c4a9e9bf48a4d67022baf8fcc7e3ba0a92ba2ae7e0b0685b89dd75751aa799d"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/moves/move.py",
+      "bytes": 1498,
+      "sha256": "774b5fec0290cf90fbc53dd155c05956b1188a128cba653a66e8cd363afe6f48"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/moves/propup.py",
+      "bytes": 4515,
+      "sha256": "d8038470172e605df618d21f7af000bf00b9092773aa81dd5fb31b8a3d0abb5f"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/moves/rotate_head.py",
+      "bytes": 3758,
+      "sha256": "13f20b458da4133e63253c6c075ebd2f8b436f9834fd1e534fc0b118d163f256"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/moves/skate.py",
+      "bytes": 3720,
+      "sha256": "00b6db06d86356329134d05f1e2ccad65d41d7581e42b840e9e2e0c65bf4e5e0"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/moves/upper_body.py",
+      "bytes": 19942,
+      "sha256": "eb6c83e1c8edc4cd9d536f080a138759714429345baec0ab83209c200b292534"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/moves/walk.py",
+      "bytes": 24407,
+      "sha256": "ddc08447a48cbfb2f164c72d37cd12ac082fbd1da4620ad22ce740d628c3712d"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/music_player.py",
+      "bytes": 19235,
+      "sha256": "36e360dc7a1cc65ce2f4c79ed05ec417865a73b02494fe8f8eebacd42c34f439"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/neutral_offset.py",
+      "bytes": 1541,
+      "sha256": "96316ab114dc0dc9738dcbdd74ccb98930a84ba95ba73d344a817fe92a450e9a"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/observer.py",
+      "bytes": 3854,
+      "sha256": "1d39097d861868334e39d7ded30b36fb8262560499c5ada2e9e9bf568fd3eab9"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/robot_controller.py",
+      "bytes": 5076,
+      "sha256": "475f5540970be9618f870795e5d6176bc6e3f39c27bce970e63559033f703b97"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/scheduler.py",
+      "bytes": 24283,
+      "sha256": "5e800263a436eb6557fd79433a9fd58a89ff8dad66f4da797afe06f3af39dcbd"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/sim/__init__.py",
+      "bytes": 71,
+      "sha256": "8d826b3a38c8e80724cd92a494355504bd7c6fd2a87be0dda10f494c7463a636"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/sim/mujoco_controller.py",
+      "bytes": 15596,
+      "sha256": "fd924c410cbcad92f3ff41742c1eecb0dfc745efec66448f6ecb8531993a7e37"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/sim/mujoco_input.py",
+      "bytes": 5074,
+      "sha256": "953d685d1d31aabd05d14aaf541ca95a1cd7140922819ee62c25c80993ed66ac"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/sim/sim_main.py",
+      "bytes": 3010,
+      "sha256": "aeed0914b4efa313e23c3f89126d19e17283aa6a465db62f1540f73b23964db2"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/song_analysis.py",
+      "bytes": 18357,
+      "sha256": "aceab95edcac896da0a64586a5532a3cb766fa1e899cd1323a695dced46293f6"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/speaker.py",
+      "bytes": 2264,
+      "sha256": "e811a0607b28bbbceccce07687563baeb3ee92e3547e5685915000451b8569bf"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/stop.py",
+      "bytes": 1733,
+      "sha256": "6d03812ee337ab70a9666e5b0bbd1756ec78c59bb432015f72a25286e45bb7ff"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/tilt_trim.py",
+      "bytes": 10579,
+      "sha256": "3f64feb11a2725bdc515cc13f783d5ec64cc24195f48fe618eec2d519bfbd184"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/upper_body_slider.py",
+      "bytes": 11413,
+      "sha256": "ef7eb82e12edd56170a837d0026e805dcb4a4f6e880721c7c49fae2cbf1a7fe4"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/voice_bridge.py",
+      "bytes": 7054,
+      "sha256": "1d46dae948f350e58cf53a1951591b5d927af78e96f78c964631d3995960dcfd"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/voice_catalog.py",
+      "bytes": 5274,
+      "sha256": "7e51164fe70d528c177e8212e6a6bab2bbd743c8b40644c17dd7139144a4e61f"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/voice_chat.py",
+      "bytes": 59522,
+      "sha256": "e4dcb936c773734904c6ba99adabcfd08e444d58d4297b0fb0458085e6155451"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/voice_preview.py",
+      "bytes": 2912,
+      "sha256": "560fcd8d226686a8ecb8bea3f8a3a83457ffc3c6bd6513c1518f285e48916d90"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/volc_tts.py",
+      "bytes": 12261,
+      "sha256": "a6c1628f2d798b0dee28ae2655f2cfe4c28eefc9c7cc69388732ecde03961f8d"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/voltage.py",
+      "bytes": 955,
+      "sha256": "5ae52cc1cb459ce91ac05ea4b2e367daaee8e757929138e9c141f0a9242b9e66"
+    },
+    {
+      "path": "upstream/xiaoxiaobai/src/walk_recorder.py",
+      "bytes": 10270,
+      "sha256": "6bd20738dfaaa4efa6582838bf02e8b067cc03c9c649b1f8e43f399201b2ce68"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 512,
+      "sha256": "2f23e170daf553680bb4bb37842a9c4cce6e2b006c744301931a7ac1260fedcc"
+    }
+  ]
+}

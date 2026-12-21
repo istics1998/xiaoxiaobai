@@ -1,0 +1,103 @@
+{
+  "previous_execution": "Original isolated seed-42 release replay; all listed complete videos and records retained.",
+  "results": [
+    {
+      "project": "xiaoxiaobai",
+      "action": "walk_low_battery_1",
+      "passed": true,
+      "duration_s": 8.0,
+      "decoded_frames": 200,
+      "reset_count": 0
+    },
+    {
+      "project": "xiaoxiaobai",
+      "action": "walk_low_battery_2",
+      "passed": true,
+      "duration_s": 8.0,
+      "decoded_frames": 200,
+      "reset_count": 0
+    },
+    {
+      "project": "xiaoxiaobai",
+      "action": "walk_free_arms",
+      "passed": true,
+      "duration_s": 8.0,
+      "decoded_frames": 200,
+      "reset_count": 0
+    },
+    {
+      "project": "xiaoxiaobai",
+      "action": "skate_glide",
+      "passed": true,
+      "duration_s": 8.0,
+      "decoded_frames": 200,
+      "reset_count": 0
+    },
+    {
+      "project": "xiaoxiaobai",
+      "action": "skate_single_leg",
+      "passed": true,
+      "duration_s": 8.0,
+      "decoded_frames": 200,
+      "reset_count": 0
+    },
+    {
+      "project": "xiaoxiaobai",
+      "action": "gymnastics",
+      "passed": true,
+      "duration_s": 45.6,
+      "decoded_frames": 1140,
+      "reset_count": 0
+    },
+    {
+      "project": "xiaoxiaobai",
+      "action": "peek",
+      "passed": true,
+      "duration_s": 15.12,
+      "decoded_frames": 378,
+      "reset_count": 0
+    },
+    {
+      "project": "xiaoxiaobai",
+      "action": "propup",
+      "passed": true,
+      "duration_s": 8.84,
+      "decoded_frames": 221,
+      "reset_count": 0
+    },
+    {
+      "project": "xiaoxiaobai",
+      "action": "chill_lie",
+      "passed": true,
+      "duration_s": 40.0,
+      "decoded_frames": 1000,
+      "reset_count": 0
+    },
+    {
+      "project": "xiaoxiaobai",
+      "action": "chill_sit",
+      "passed": true,
+      "duration_s": 40.0,
+      "decoded_frames": 1000,
+      "reset_count": 0
+    },
+    {
+      "project": "xiaoxiaobai",
+      "action": "chill_chair",
+      "passed": true,
+      "duration_s": 40.0,
+      "decoded_frames": 1000,
+      "reset_count": 0
+    },
+    {
+      "project": "xiaoxiaobai",
+      "action": "wake_stretch",
+      "passed": true,
+      "duration_s": 9.0,
+      "decoded_frames": 225,
+      "reset_count": 0
+    }
+  ],
+  "publication_check": "Static packaging and source/hash audit only; simulation not rerun for GitHub publication.",
+  "limits": "Video completeness is not motion success or real-robot reliability."
+}

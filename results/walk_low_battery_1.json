@@ -1,0 +1,29 @@
+{
+  "refresh_command_observation": false,
+  "requested_speed": 0.2,
+  "case": "walk_low_battery_1",
+  "file": "walk_low_battery_1.onnx",
+  "task": "Mjlab-Velocity-Xiaoxiaobai",
+  "type": "neural_policy",
+  "observation_path": "task actor observation",
+  "status": "executed",
+  "seed": 42,
+  "seconds": 8.0,
+  "steps": 400,
+  "deployment_no_reset": false,
+  "reset_count": 0,
+  "termination_events": [],
+  "physical_fall_events": 0,
+  "policy_sha256": "f4c34ffc41721bb06156d155ed18d8c1d8574cea7c8f342d613185c8ccf5afaa",
+  "video": "results/walk_low_battery_1.mp4",
+  "min_height": 0.17178013920783997,
+  "max_tilt_deg": 8.424689292907715,
+  "final_height": 0.1782449185848236,
+  "final_tilt_deg": 5.697497367858887,
+  "displacement_xyz": [
+    0.12117886543273926,
+    1.4819977283477783,
+    -0.012119606137275696
+  ],
+  "head_pitch": "Not simulated in the upstream model"
+}
